@@ -1,0 +1,2475 @@
+# compiler: R8
+# compiler_version: 4.0.52
+# min_api: 30
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.1"}
+# pg_map_id: 2b58820
+# pg_map_hash: SHA-256 2b58820e15834f331244dfa2e3bae034109b8955a8b21bb9276cfe3fc087aab4
+bitter.jnibridge.JNIBridge -> bitter.jnibridge.JNIBridge:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void disableInterfaceProxy(java.lang.Object) -> disableInterfaceProxy
+    0:0:java.lang.Object newInterfaceProxy(long,java.lang.Class[]) -> newInterfaceProxy
+bitter.jnibridge.a -> bitter.jnibridge.a:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:java.lang.Object[] -$$Nest$fgeta(bitter.jnibridge.a) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputb(bitter.jnibridge.a,long) -> -$$Nest$fputb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(long) -> <init>
+    0:0:java.lang.Object invoke(java.lang.Object,java.lang.reflect.Method,java.lang.Object[]) -> invoke
+com.google.androidgamesdk.ChoreographerCallback -> com.google.androidgamesdk.ChoreographerCallback:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(long) -> <init>
+    0:0:void doFrame(long) -> doFrame
+    0:0:void postFrameCallback() -> postFrameCallback
+    0:0:void postFrameCallbackDelayed(long) -> postFrameCallbackDelayed
+    0:0:void terminate() -> terminate
+com.google.androidgamesdk.SwappyDisplayManager -> com.google.androidgamesdk.SwappyDisplayManager:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:android.app.Activity -$$Nest$fgetmActivity(com.google.androidgamesdk.SwappyDisplayManager) -> -$$Nest$fgetmActivity
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(long,android.app.Activity) -> <init>
+    0:0:boolean modeMatchesCurrentResolution(android.view.Display$Mode) -> modeMatchesCurrentResolution
+    0:0:void onDisplayAdded(int) -> onDisplayAdded
+    0:0:void onDisplayChanged(int) -> onDisplayChanged
+    0:0:void onDisplayRemoved(int) -> onDisplayRemoved
+    0:0:void setPreferredDisplayModeId(int) -> setPreferredDisplayModeId
+    0:0:void terminate() -> terminate
+    0:0:void updateSupportedRefreshRates(android.view.Display) -> updateSupportedRefreshRates
+com.google.androidgamesdk.a -> com.google.androidgamesdk.a:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.google.androidgamesdk.ChoreographerCallback) -> <init>
+    0:0:void run() -> run
+com.google.androidgamesdk.b -> com.google.androidgamesdk.b:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.google.androidgamesdk.b-IA) -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void run() -> run
+com.google.androidgamesdk.b-IA -> com.google.androidgamesdk.b-IA:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+com.google.androidgamesdk.c -> com.google.androidgamesdk.c:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.google.androidgamesdk.SwappyDisplayManager,int) -> <init>
+    0:0:void run() -> run
+com.google.androidgamesdk.d -> com.google.androidgamesdk.d:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>() -> <init>
+    0:0:void <init>(com.google.androidgamesdk.d-IA) -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void run() -> run
+    0:0:void start() -> start
+com.google.androidgamesdk.d-IA -> com.google.androidgamesdk.d-IA:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+com.google.ar.core.Anchor -> com.google.ar.core.Anchor:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:void detach() -> detach
+    1:2:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:1:java.lang.String getCloudAnchorId() -> getCloudAnchorId
+    1:2:com.google.ar.core.Anchor$CloudAnchorState getCloudAnchorState() -> getCloudAnchorState
+    1:1:com.google.ar.core.Pose getPose() -> getPose
+    1:2:com.google.ar.core.Anchor$TerrainAnchorState getTerrainAnchorState() -> getTerrainAnchorState
+    1:2:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.Anchor$CloudAnchorState -> com.google.ar.core.Anchor$CloudAnchorState:
+    0:0:com.google.ar.core.Anchor$CloudAnchorState[] $values() -> $values
+    1:14:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Anchor$CloudAnchorState forNumber(int) -> forNumber
+    0:0:boolean isError() -> isError
+    1:1:com.google.ar.core.Anchor$CloudAnchorState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Anchor$CloudAnchorState[] values() -> values
+com.google.ar.core.Anchor$RooftopAnchorState -> com.google.ar.core.Anchor$RooftopAnchorState:
+    0:0:com.google.ar.core.Anchor$RooftopAnchorState[] $values() -> $values
+    1:6:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Anchor$RooftopAnchorState forNumber(int) -> forNumber
+    0:0:boolean isError() -> isError
+    1:1:com.google.ar.core.Anchor$RooftopAnchorState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Anchor$RooftopAnchorState[] values() -> values
+com.google.ar.core.Anchor$TerrainAnchorState -> com.google.ar.core.Anchor$TerrainAnchorState:
+    0:0:com.google.ar.core.Anchor$TerrainAnchorState[] $values() -> $values
+    1:7:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Anchor$TerrainAnchorState forNumber(int) -> forNumber
+    0:0:boolean isError() -> isError
+    1:1:com.google.ar.core.Anchor$TerrainAnchorState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Anchor$TerrainAnchorState[] values() -> values
+com.google.ar.core.ArCoreApk -> com.google.ar.core.ArCoreApk:
+    0:0:void <init>() -> <init>
+    1:1:com.google.ar.core.ArCoreApk$Availability checkAvailability(android.content.Context) -> checkAvailability
+    1:1:void checkAvailabilityAsync(android.content.Context,java.util.function.Consumer) -> checkAvailabilityAsync
+    1:1:com.google.ar.core.ArCoreApk getInstance() -> getInstance
+    1:1:com.google.ar.core.ArCoreApk$InstallStatus requestInstall(android.app.Activity,boolean) -> requestInstall
+    2:2:com.google.ar.core.ArCoreApk$InstallStatus requestInstall(android.app.Activity,boolean,com.google.ar.core.ArCoreApk$InstallBehavior,com.google.ar.core.ArCoreApk$UserMessageType) -> requestInstall
+com.google.ar.core.ArCoreApk$Availability -> com.google.ar.core.ArCoreApk$Availability:
+    0:0:com.google.ar.core.ArCoreApk$Availability[] $values() -> $values
+    1:8:void <clinit>() -> <clinit>
+    0:0:void <init>(java.lang.String,int,int,byte[]) -> <init>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.ArCoreApk$Availability forNumber(int) -> forNumber
+    0:0:boolean isSupported() -> isSupported
+    0:0:boolean isTransient() -> isTransient
+    0:0:boolean isUnknown() -> isUnknown
+    0:0:boolean isUnsupported() -> isUnsupported
+    1:1:com.google.ar.core.ArCoreApk$Availability valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.ArCoreApk$Availability[] values() -> values
+com.google.ar.core.ArCoreApk$InstallBehavior -> com.google.ar.core.ArCoreApk$InstallBehavior:
+    0:0:com.google.ar.core.ArCoreApk$InstallBehavior[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.ArCoreApk$InstallBehavior forNumber(int) -> forNumber
+    1:1:com.google.ar.core.ArCoreApk$InstallBehavior valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.ArCoreApk$InstallBehavior[] values() -> values
+com.google.ar.core.ArCoreApk$InstallStatus -> com.google.ar.core.ArCoreApk$InstallStatus:
+    0:0:com.google.ar.core.ArCoreApk$InstallStatus[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.ArCoreApk$InstallStatus forNumber(int) -> forNumber
+    1:1:com.google.ar.core.ArCoreApk$InstallStatus valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.ArCoreApk$InstallStatus[] values() -> values
+com.google.ar.core.ArCoreApk$UserMessageType -> com.google.ar.core.ArCoreApk$UserMessageType:
+    0:0:com.google.ar.core.ArCoreApk$UserMessageType[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.ArCoreApk$UserMessageType forNumber(int) -> forNumber
+    1:1:com.google.ar.core.ArCoreApk$UserMessageType valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.ArCoreApk$UserMessageType[] values() -> values
+com.google.ar.core.ArCoreApkJniAdapter -> com.google.ar.core.ArCoreApkJniAdapter:
+    1:15:void <clinit>() -> <clinit>
+    1:1:void a(long,long,com.google.ar.core.ArCoreApk$Availability) -> a
+    1:4:int b(java.lang.Throwable) -> b
+    1:3:int checkAvailability(android.content.Context) -> checkAvailability
+    1:4:void checkAvailabilityAsync(android.content.Context,long,long) -> checkAvailabilityAsync
+    1:4:int requestInstall(android.app.Activity,boolean,int[]) -> requestInstall
+    1:6:int requestInstallCustom(android.app.Activity,boolean,int,int,int[]) -> requestInstallCustom
+com.google.ar.core.ArImage -> com.google.ar.core.ArImage:
+    1:2:void <init>(com.google.ar.core.Session,long) -> <init>
+    0:0:int a(long,long,int) -> a
+    0:0:int b(long,long,int) -> b
+    0:0:java.nio.ByteBuffer c(long,long,int) -> c
+    1:1:void close() -> close
+    0:0:com.google.ar.core.Session d() -> d
+    1:1:android.graphics.Rect getCropRect() -> getCropRect
+    1:2:int getFormat() -> getFormat
+    1:2:int getHeight() -> getHeight
+    1:4:android.media.Image$Plane[] getPlanes() -> getPlanes
+    1:2:long getTimestamp() -> getTimestamp
+    1:2:int getWidth() -> getWidth
+    1:1:void setCropRect(android.graphics.Rect) -> setCropRect
+    1:1:void setTimestamp(long) -> setTimestamp
+com.google.ar.core.AugmentedFace -> com.google.ar.core.AugmentedFace:
+    1:1:void <init>() -> <init>
+    2:3:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:1:com.google.ar.core.Pose getCenterPose() -> getCenterPose
+    0:0:java.nio.FloatBuffer getMeshNormals() -> getMeshNormals
+    0:0:java.nio.FloatBuffer getMeshTextureCoordinates() -> getMeshTextureCoordinates
+    0:0:java.nio.ShortBuffer getMeshTriangleIndices() -> getMeshTriangleIndices
+    0:0:java.nio.FloatBuffer getMeshVertices() -> getMeshVertices
+    1:1:com.google.ar.core.Pose getRegionPose(com.google.ar.core.AugmentedFace$RegionType) -> getRegionPose
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+    1:16:void populateMeshData() -> populateMeshData
+com.google.ar.core.AugmentedFace$RegionType -> com.google.ar.core.AugmentedFace$RegionType:
+    0:0:com.google.ar.core.AugmentedFace$RegionType[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.google.ar.core.AugmentedFace$RegionType valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.AugmentedFace$RegionType[] values() -> values
+com.google.ar.core.AugmentedImage -> com.google.ar.core.AugmentedImage:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:1:com.google.ar.core.Pose getCenterPose() -> getCenterPose
+    1:1:float getExtentX() -> getExtentX
+    1:1:float getExtentZ() -> getExtentZ
+    1:1:int getIndex() -> getIndex
+    1:1:java.lang.String getName() -> getName
+    1:2:com.google.ar.core.AugmentedImage$TrackingMethod getTrackingMethod() -> getTrackingMethod
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.AugmentedImage$TrackingMethod -> com.google.ar.core.AugmentedImage$TrackingMethod:
+    0:0:com.google.ar.core.AugmentedImage$TrackingMethod[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.AugmentedImage$TrackingMethod forNumber(int) -> forNumber
+    1:1:com.google.ar.core.AugmentedImage$TrackingMethod valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.AugmentedImage$TrackingMethod[] values() -> values
+com.google.ar.core.AugmentedImageDatabase -> com.google.ar.core.AugmentedImageDatabase:
+    1:1:void <init>(com.google.ar.core.Session) -> <init>
+    2:2:void <init>(com.google.ar.core.Session,long) -> <init>
+    1:5:int addImage(java.lang.String,android.graphics.Bitmap) -> addImage
+    6:10:int addImage(java.lang.String,android.graphics.Bitmap,float) -> addImage
+    1:13:java.nio.ByteBuffer convertBitmapToGrayscaleDirectBuffer(android.graphics.Bitmap) -> convertBitmapToGrayscaleDirectBuffer
+    1:3:com.google.ar.core.AugmentedImageDatabase deserialize(com.google.ar.core.Session,java.io.InputStream) -> deserialize
+    1:2:void finalize() -> finalize
+    1:1:int getNumImages() -> getNumImages
+    1:6:java.nio.ByteBuffer loadDirectByteBuffer(java.io.InputStream) -> loadDirectByteBuffer
+    1:3:void serialize(java.io.OutputStream) -> serialize
+com.google.ar.core.Camera -> com.google.ar.core.Camera:
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session,com.google.ar.core.Frame) -> <init>
+    1:2:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:1:com.google.ar.core.Pose getDisplayOrientedPose() -> getDisplayOrientedPose
+    1:3:com.google.ar.core.CameraIntrinsics getImageIntrinsics() -> getImageIntrinsics
+    1:1:com.google.ar.core.Pose getPose() -> getPose
+    1:1:void getProjectionMatrix(float[],int,float,float) -> getProjectionMatrix
+    1:3:com.google.ar.core.CameraIntrinsics getTextureIntrinsics() -> getTextureIntrinsics
+    1:2:com.google.ar.core.TrackingFailureReason getTrackingFailureReason() -> getTrackingFailureReason
+    1:2:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:void getViewMatrix(float[],int) -> getViewMatrix
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.CameraConfig -> com.google.ar.core.CameraConfig:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(com.google.ar.core.Session,long) -> <init>
+    1:2:void finalize() -> finalize
+    1:1:java.lang.String getCameraId() -> getCameraId
+    1:2:com.google.ar.core.CameraConfig$DepthSensorUsage getDepthSensorUsage() -> getDepthSensorUsage
+    1:2:com.google.ar.core.CameraConfig$FacingDirection getFacingDirection() -> getFacingDirection
+    1:2:android.util.Range getFpsRange() -> getFpsRange
+    1:2:android.util.Size getImageSize() -> getImageSize
+    1:2:com.google.ar.core.CameraConfig$StereoCameraUsage getStereoCameraUsage() -> getStereoCameraUsage
+    1:2:android.util.Size getTextureSize() -> getTextureSize
+com.google.ar.core.CameraConfig$DepthSensorUsage -> com.google.ar.core.CameraConfig$DepthSensorUsage:
+    0:0:com.google.ar.core.CameraConfig$DepthSensorUsage[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:java.util.EnumSet forBitFlags(int) -> forBitFlags
+    1:4:com.google.ar.core.CameraConfig$DepthSensorUsage forNumber(int) -> forNumber
+    1:1:com.google.ar.core.CameraConfig$DepthSensorUsage valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.CameraConfig$DepthSensorUsage[] values() -> values
+com.google.ar.core.CameraConfig$FacingDirection -> com.google.ar.core.CameraConfig$FacingDirection:
+    0:0:com.google.ar.core.CameraConfig$FacingDirection[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.CameraConfig$FacingDirection forNumber(int) -> forNumber
+    1:1:com.google.ar.core.CameraConfig$FacingDirection valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.CameraConfig$FacingDirection[] values() -> values
+com.google.ar.core.CameraConfig$StereoCameraUsage -> com.google.ar.core.CameraConfig$StereoCameraUsage:
+    0:0:com.google.ar.core.CameraConfig$StereoCameraUsage[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:java.util.EnumSet forBitFlags(int) -> forBitFlags
+    1:4:com.google.ar.core.CameraConfig$StereoCameraUsage forNumber(int) -> forNumber
+    1:1:com.google.ar.core.CameraConfig$StereoCameraUsage valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.CameraConfig$StereoCameraUsage[] values() -> values
+com.google.ar.core.CameraConfig$TargetFps -> com.google.ar.core.CameraConfig$TargetFps:
+    0:0:com.google.ar.core.CameraConfig$TargetFps[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:java.util.EnumSet forBitFlags(int) -> forBitFlags
+    1:1:com.google.ar.core.CameraConfig$TargetFps valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.CameraConfig$TargetFps[] values() -> values
+com.google.ar.core.CameraConfigFilter -> com.google.ar.core.CameraConfigFilter:
+    1:1:void <clinit>() -> <clinit>
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session) -> <init>
+    1:2:void finalize() -> finalize
+    1:2:java.util.EnumSet getDepthSensorUsage() -> getDepthSensorUsage
+    1:2:com.google.ar.core.CameraConfig$FacingDirection getFacingDirection() -> getFacingDirection
+    1:2:java.util.EnumSet getStereoCameraUsage() -> getStereoCameraUsage
+    1:2:java.util.EnumSet getTargetFps() -> getTargetFps
+    1:3:com.google.ar.core.CameraConfigFilter setDepthSensorUsage(java.util.EnumSet) -> setDepthSensorUsage
+    1:1:com.google.ar.core.CameraConfigFilter setFacingDirection(com.google.ar.core.CameraConfig$FacingDirection) -> setFacingDirection
+    1:3:com.google.ar.core.CameraConfigFilter setStereoCameraUsage(java.util.EnumSet) -> setStereoCameraUsage
+    1:3:com.google.ar.core.CameraConfigFilter setTargetFps(java.util.EnumSet) -> setTargetFps
+com.google.ar.core.CameraIntrinsics -> com.google.ar.core.CameraIntrinsics:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:2:void finalize() -> finalize
+    1:1:float[] getFocalLength() -> getFocalLength
+    2:2:void getFocalLength(float[],int) -> getFocalLength
+    1:1:int[] getImageDimensions() -> getImageDimensions
+    2:2:void getImageDimensions(int[],int) -> getImageDimensions
+    1:1:float[] getPrincipalPoint() -> getPrincipalPoint
+    2:2:void getPrincipalPoint(float[],int) -> getPrincipalPoint
+com.google.ar.core.Config -> com.google.ar.core.Config:
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session) -> <init>
+    3:3:void <init>(com.google.ar.core.Session,long) -> <init>
+    1:2:void finalize() -> finalize
+    1:2:com.google.ar.core.Config$AugmentedFaceMode getAugmentedFaceMode() -> getAugmentedFaceMode
+    1:3:com.google.ar.core.AugmentedImageDatabase getAugmentedImageDatabase() -> getAugmentedImageDatabase
+    1:2:com.google.ar.core.Config$CloudAnchorMode getCloudAnchorMode() -> getCloudAnchorMode
+    1:1:com.google.ar.core.Config$DepthMode getDepthMode() -> getDepthMode
+    1:1:com.google.ar.core.Config$FlashMode getFlashMode() -> getFlashMode
+    1:1:com.google.ar.core.Config$FocusMode getFocusMode() -> getFocusMode
+    1:2:com.google.ar.core.Config$GeospatialMode getGeospatialMode() -> getGeospatialMode
+    1:2:com.google.ar.core.Config$ImageStabilizationMode getImageStabilizationMode() -> getImageStabilizationMode
+    1:2:com.google.ar.core.Config$InstantPlacementMode getInstantPlacementMode() -> getInstantPlacementMode
+    1:2:com.google.ar.core.Config$LightEstimationMode getLightEstimationMode() -> getLightEstimationMode
+    1:2:com.google.ar.core.Config$PlaneFindingMode getPlaneFindingMode() -> getPlaneFindingMode
+    1:1:com.google.ar.core.Config$SemanticMode getSemanticMode() -> getSemanticMode
+    1:2:com.google.ar.core.Config$StreetscapeGeometryMode getStreetscapeGeometryMode() -> getStreetscapeGeometryMode
+    1:2:com.google.ar.core.Config$TextureUpdateMode getTextureUpdateMode() -> getTextureUpdateMode
+    1:1:com.google.ar.core.Config$UpdateMode getUpdateMode() -> getUpdateMode
+    1:1:com.google.ar.core.Config setAugmentedFaceMode(com.google.ar.core.Config$AugmentedFaceMode) -> setAugmentedFaceMode
+    1:1:com.google.ar.core.Config setAugmentedImageDatabase(com.google.ar.core.AugmentedImageDatabase) -> setAugmentedImageDatabase
+    1:1:com.google.ar.core.Config setCloudAnchorMode(com.google.ar.core.Config$CloudAnchorMode) -> setCloudAnchorMode
+    1:1:com.google.ar.core.Config setDepthMode(com.google.ar.core.Config$DepthMode) -> setDepthMode
+    1:1:com.google.ar.core.Config setFlashMode(com.google.ar.core.Config$FlashMode) -> setFlashMode
+    1:1:com.google.ar.core.Config setFocusMode(com.google.ar.core.Config$FocusMode) -> setFocusMode
+    1:1:com.google.ar.core.Config setGeospatialMode(com.google.ar.core.Config$GeospatialMode) -> setGeospatialMode
+    1:1:com.google.ar.core.Config setImageStabilizationMode(com.google.ar.core.Config$ImageStabilizationMode) -> setImageStabilizationMode
+    1:1:com.google.ar.core.Config setInstantPlacementMode(com.google.ar.core.Config$InstantPlacementMode) -> setInstantPlacementMode
+    1:1:com.google.ar.core.Config setLightEstimationMode(com.google.ar.core.Config$LightEstimationMode) -> setLightEstimationMode
+    1:1:com.google.ar.core.Config setPlaneFindingMode(com.google.ar.core.Config$PlaneFindingMode) -> setPlaneFindingMode
+    1:1:com.google.ar.core.Config setSemanticMode(com.google.ar.core.Config$SemanticMode) -> setSemanticMode
+    1:1:com.google.ar.core.Config setStreetscapeGeometryMode(com.google.ar.core.Config$StreetscapeGeometryMode) -> setStreetscapeGeometryMode
+    1:1:com.google.ar.core.Config setTextureUpdateMode(com.google.ar.core.Config$TextureUpdateMode) -> setTextureUpdateMode
+    1:1:com.google.ar.core.Config setUpdateMode(com.google.ar.core.Config$UpdateMode) -> setUpdateMode
+com.google.ar.core.Config$AugmentedFaceMode -> com.google.ar.core.Config$AugmentedFaceMode:
+    0:0:com.google.ar.core.Config$AugmentedFaceMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$AugmentedFaceMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$AugmentedFaceMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$AugmentedFaceMode[] values() -> values
+com.google.ar.core.Config$CloudAnchorMode -> com.google.ar.core.Config$CloudAnchorMode:
+    0:0:com.google.ar.core.Config$CloudAnchorMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$CloudAnchorMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$CloudAnchorMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$CloudAnchorMode[] values() -> values
+com.google.ar.core.Config$DepthMode -> com.google.ar.core.Config$DepthMode:
+    0:0:com.google.ar.core.Config$DepthMode[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$DepthMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$DepthMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$DepthMode[] values() -> values
+com.google.ar.core.Config$FlashMode -> com.google.ar.core.Config$FlashMode:
+    0:0:com.google.ar.core.Config$FlashMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$FlashMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$FlashMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$FlashMode[] values() -> values
+com.google.ar.core.Config$FocusMode -> com.google.ar.core.Config$FocusMode:
+    0:0:com.google.ar.core.Config$FocusMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$FocusMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$FocusMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$FocusMode[] values() -> values
+com.google.ar.core.Config$GeospatialMode -> com.google.ar.core.Config$GeospatialMode:
+    0:0:com.google.ar.core.Config$GeospatialMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$GeospatialMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$GeospatialMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$GeospatialMode[] values() -> values
+com.google.ar.core.Config$ImageStabilizationMode -> com.google.ar.core.Config$ImageStabilizationMode:
+    0:0:com.google.ar.core.Config$ImageStabilizationMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$ImageStabilizationMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$ImageStabilizationMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$ImageStabilizationMode[] values() -> values
+com.google.ar.core.Config$InstantPlacementMode -> com.google.ar.core.Config$InstantPlacementMode:
+    0:0:com.google.ar.core.Config$InstantPlacementMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$InstantPlacementMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$InstantPlacementMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$InstantPlacementMode[] values() -> values
+com.google.ar.core.Config$LightEstimationMode -> com.google.ar.core.Config$LightEstimationMode:
+    0:0:com.google.ar.core.Config$LightEstimationMode[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$LightEstimationMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$LightEstimationMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$LightEstimationMode[] values() -> values
+com.google.ar.core.Config$PlaneFindingMode -> com.google.ar.core.Config$PlaneFindingMode:
+    0:0:com.google.ar.core.Config$PlaneFindingMode[] $values() -> $values
+    1:5:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$PlaneFindingMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$PlaneFindingMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$PlaneFindingMode[] values() -> values
+com.google.ar.core.Config$SemanticMode -> com.google.ar.core.Config$SemanticMode:
+    0:0:com.google.ar.core.Config$SemanticMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$SemanticMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$SemanticMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$SemanticMode[] values() -> values
+com.google.ar.core.Config$StreetscapeGeometryMode -> com.google.ar.core.Config$StreetscapeGeometryMode:
+    0:0:com.google.ar.core.Config$StreetscapeGeometryMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$StreetscapeGeometryMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$StreetscapeGeometryMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$StreetscapeGeometryMode[] values() -> values
+com.google.ar.core.Config$TextureUpdateMode -> com.google.ar.core.Config$TextureUpdateMode:
+    0:0:com.google.ar.core.Config$TextureUpdateMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$TextureUpdateMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$TextureUpdateMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$TextureUpdateMode[] values() -> values
+com.google.ar.core.Config$UpdateMode -> com.google.ar.core.Config$UpdateMode:
+    0:0:com.google.ar.core.Config$UpdateMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Config$UpdateMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Config$UpdateMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Config$UpdateMode[] values() -> values
+com.google.ar.core.Coordinates2d -> com.google.ar.core.Coordinates2d:
+    0:0:com.google.ar.core.Coordinates2d[] $values() -> $values
+    1:8:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Coordinates2d forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Coordinates2d valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Coordinates2d[] values() -> values
+com.google.ar.core.Coordinates3d -> com.google.ar.core.Coordinates3d:
+    0:0:com.google.ar.core.Coordinates3d[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Coordinates3d forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Coordinates3d valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Coordinates3d[] values() -> values
+com.google.ar.core.DepthPoint -> com.google.ar.core.DepthPoint:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.Earth -> com.google.ar.core.Earth:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:2:com.google.ar.core.Anchor createAnchor(double,double,double,float,float,float,float) -> createAnchor
+    3:4:com.google.ar.core.Anchor createAnchor(double,double,double,float[]) -> createAnchor
+    5:5:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:2:com.google.ar.core.GeospatialPose getCameraGeospatialPose() -> getCameraGeospatialPose
+    1:1:com.google.ar.core.Earth$EarthState getEarthState() -> getEarthState
+    1:2:com.google.ar.core.GeospatialPose getGeospatialPose(com.google.ar.core.Pose) -> getGeospatialPose
+    1:1:com.google.ar.core.Pose getPose(double,double,double,float,float,float,float) -> getPose
+    1:2:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+    1:4:com.google.ar.core.ResolveAnchorOnRooftopFuture resolveAnchorOnRooftopAsync(double,double,double,float,float,float,float,java.util.function.BiConsumer) -> resolveAnchorOnRooftopAsync
+    1:2:com.google.ar.core.Anchor resolveAnchorOnTerrain(double,double,double,float,float,float,float) -> resolveAnchorOnTerrain
+    1:4:com.google.ar.core.ResolveAnchorOnTerrainFuture resolveAnchorOnTerrainAsync(double,double,double,float,float,float,float,java.util.function.BiConsumer) -> resolveAnchorOnTerrainAsync
+com.google.ar.core.Earth$EarthState -> com.google.ar.core.Earth$EarthState:
+    0:0:com.google.ar.core.Earth$EarthState[] $values() -> $values
+    1:7:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Earth$EarthState forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Earth$EarthState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Earth$EarthState[] values() -> values
+com.google.ar.core.Frame -> com.google.ar.core.Frame:
+    1:2:void <clinit>() -> <clinit>
+    0:0:void <init>() -> <init>
+    1:1:void <init>(com.google.ar.core.Session) -> <init>
+    2:2:void <init>(com.google.ar.core.Session,long) -> <init>
+    1:2:android.media.Image acquireCameraImage() -> acquireCameraImage
+    1:2:android.media.Image acquireDepthImage() -> acquireDepthImage
+    1:3:android.media.Image acquireDepthImage16Bits() -> acquireDepthImage16Bits
+    1:3:com.google.ar.core.PointCloud acquirePointCloud() -> acquirePointCloud
+    1:3:android.media.Image acquireRawDepthConfidenceImage() -> acquireRawDepthConfidenceImage
+    1:2:android.media.Image acquireRawDepthImage() -> acquireRawDepthImage
+    1:3:android.media.Image acquireRawDepthImage16Bits() -> acquireRawDepthImage16Bits
+    1:3:android.media.Image acquireSemanticConfidenceImage() -> acquireSemanticConfidenceImage
+    1:2:android.media.Image acquireSemanticImage() -> acquireSemanticImage
+    1:6:java.util.List convertNativeHitResultsToList(long[]) -> convertNativeHitResultsToList
+    1:2:void finalize() -> finalize
+    1:1:long getAndroidCameraTimestamp() -> getAndroidCameraTimestamp
+    1:1:com.google.ar.core.Pose getAndroidSensorPose() -> getAndroidSensorPose
+    1:1:com.google.ar.core.Camera getCamera() -> getCamera
+    1:1:int getCameraTextureName() -> getCameraTextureName
+    1:2:android.hardware.HardwareBuffer getHardwareBuffer() -> getHardwareBuffer
+    1:3:com.google.ar.core.ImageMetadata getImageMetadata() -> getImageMetadata
+    1:2:com.google.ar.core.LightEstimate getLightEstimate() -> getLightEstimate
+    1:1:float getSemanticLabelFraction(com.google.ar.core.SemanticLabel) -> getSemanticLabelFraction
+    1:1:long getTimestamp() -> getTimestamp
+    1:2:java.util.Collection getUpdatedAnchors() -> getUpdatedAnchors
+    1:5:java.util.Collection getUpdatedTrackData(java.util.UUID) -> getUpdatedTrackData
+    1:5:java.util.Collection getUpdatedTrackables(java.lang.Class) -> getUpdatedTrackables
+    1:1:boolean hasDisplayGeometryChanged() -> hasDisplayGeometryChanged
+    1:2:java.util.List hitTest(float,float) -> hitTest
+    3:3:java.util.List hitTest(android.view.MotionEvent) -> hitTest
+    4:6:java.util.List hitTest(float[],int,float[],int) -> hitTest
+    1:3:java.util.List hitTestInstantPlacement(float,float,float) -> hitTestInstantPlacement
+    1:10:void recordTrackData(java.util.UUID,java.nio.ByteBuffer) -> recordTrackData
+    1:1:void transformCoordinates2d(com.google.ar.core.Coordinates2d,java.nio.FloatBuffer,com.google.ar.core.Coordinates2d,java.nio.FloatBuffer) -> transformCoordinates2d
+    2:2:void transformCoordinates2d(com.google.ar.core.Coordinates2d,float[],com.google.ar.core.Coordinates2d,float[]) -> transformCoordinates2d
+    1:1:void transformCoordinates3d(com.google.ar.core.Coordinates2d,java.nio.FloatBuffer,com.google.ar.core.Coordinates3d,java.nio.FloatBuffer) -> transformCoordinates3d
+    2:2:void transformCoordinates3d(com.google.ar.core.Coordinates2d,float[],com.google.ar.core.Coordinates3d,float[]) -> transformCoordinates3d
+    1:3:void transformDisplayUvCoords(java.nio.FloatBuffer,java.nio.FloatBuffer) -> transformDisplayUvCoords
+com.google.ar.core.FutureImpl -> com.google.ar.core.FutureImpl:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    1:1:boolean cancel() -> cancel
+    1:2:void finalize() -> finalize
+    1:1:com.google.ar.core.FutureState getState() -> getState
+com.google.ar.core.FutureState -> com.google.ar.core.FutureState:
+    0:0:com.google.ar.core.FutureState[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.FutureState forNumber(int) -> forNumber
+    1:1:com.google.ar.core.FutureState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.FutureState[] values() -> values
+com.google.ar.core.GeospatialPose -> com.google.ar.core.GeospatialPose:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:2:void finalize() -> finalize
+    1:1:double getAltitude() -> getAltitude
+    1:1:float[] getEastUpSouthQuaternion() -> getEastUpSouthQuaternion
+    1:1:double getHeading() -> getHeading
+    1:1:double getHeadingAccuracy() -> getHeadingAccuracy
+    1:1:double getHorizontalAccuracy() -> getHorizontalAccuracy
+    1:1:double getLatitude() -> getLatitude
+    1:1:double getLongitude() -> getLongitude
+    1:1:double getOrientationYawAccuracy() -> getOrientationYawAccuracy
+    1:1:double getVerticalAccuracy() -> getVerticalAccuracy
+com.google.ar.core.HitResult -> com.google.ar.core.HitResult:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:2:com.google.ar.core.Anchor createAnchor() -> createAnchor
+    1:2:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:1:float getDistance() -> getDistance
+    1:1:com.google.ar.core.Pose getHitPose() -> getHitPose
+    1:2:com.google.ar.core.Trackable getTrackable() -> getTrackable
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.HostCloudAnchorFuture -> com.google.ar.core.HostCloudAnchorFuture:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    1:1:boolean cancel() -> cancel
+    1:1:java.lang.String getResultCloudAnchorId() -> getResultCloudAnchorId
+    1:2:com.google.ar.core.Anchor$CloudAnchorState getResultCloudAnchorState() -> getResultCloudAnchorState
+    1:1:com.google.ar.core.FutureState getState() -> getState
+com.google.ar.core.HostCloudAnchorFuture$CallbackWrapper -> com.google.ar.core.HostCloudAnchorFuture$CallbackWrapper:
+    0:0:void <init>(java.util.function.BiConsumer) -> <init>
+    1:2:void accept(java.lang.String,int) -> accept
+com.google.ar.core.ImageFormat -> com.google.ar.core.ImageFormat:
+    0:0:void <init>() -> <init>
+com.google.ar.core.ImageMetadata -> com.google.ar.core.ImageMetadata:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:2:void finalize() -> finalize
+    1:6:byte getByte(int) -> getByte
+    1:6:byte[] getByteArray(int) -> getByteArray
+    1:6:double getDouble(int) -> getDouble
+    1:6:double[] getDoubleArray(int) -> getDoubleArray
+    1:6:float getFloat(int) -> getFloat
+    1:6:float[] getFloatArray(int) -> getFloatArray
+    1:6:int getInt(int) -> getInt
+    1:6:int[] getIntArray(int) -> getIntArray
+    1:2:long[] getKeys() -> getKeys
+    1:7:long getLong(int) -> getLong
+    1:6:long[] getLongArray(int) -> getLongArray
+    1:6:void getMetdataEntry(int,com.google.ar.core.q) -> getMetdataEntry
+    1:6:android.util.Rational getRational(int) -> getRational
+    1:6:android.util.Rational[] getRationalArray(int) -> getRationalArray
+com.google.ar.core.InstallActivity -> com.google.ar.core.InstallActivity:
+    1:2:void <init>() -> <init>
+    0:0:void a() -> a
+    1:12:void animateToSpinner() -> animateToSpinner
+    0:0:void b() -> b
+    0:0:void c(java.lang.Exception) -> c
+    1:1:void closeInstaller() -> closeInstaller
+    0:0:void d() -> d
+    0:0:void e() -> e
+    0:0:void f(com.google.ar.core.w) -> f
+    1:1:void finish() -> finish
+    1:3:void finishWithFailure(java.lang.Exception) -> finishWithFailure
+    0:0:boolean g() -> g
+    1:1:boolean isOptional() -> isOptional
+    1:2:void onActivityResult(int,int,android.content.Intent) -> onActivityResult
+    1:20:void onCreate(android.os.Bundle) -> onCreate
+    1:2:void onDestroy() -> onDestroy
+    0:0:void onNewIntent(android.content.Intent) -> onNewIntent
+    1:6:void onResume() -> onResume
+    1:2:void onSaveInstanceState(android.os.Bundle) -> onSaveInstanceState
+    1:11:void showEducationDialog() -> showEducationDialog
+    1:21:void showSpinner() -> showSpinner
+    1:3:void startInstaller() -> startInstaller
+com.google.ar.core.InstantPlacementPoint -> com.google.ar.core.InstantPlacementPoint:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:1:com.google.ar.core.Pose getPose() -> getPose
+    1:2:com.google.ar.core.InstantPlacementPoint$TrackingMethod getTrackingMethod() -> getTrackingMethod
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.InstantPlacementPoint$TrackingMethod -> com.google.ar.core.InstantPlacementPoint$TrackingMethod:
+    0:0:com.google.ar.core.InstantPlacementPoint$TrackingMethod[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.InstantPlacementPoint$TrackingMethod fromNumber(int) -> fromNumber
+    1:1:com.google.ar.core.InstantPlacementPoint$TrackingMethod valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.InstantPlacementPoint$TrackingMethod[] values() -> values
+com.google.ar.core.LightEstimate -> com.google.ar.core.LightEstimate:
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session) -> <init>
+    1:6:android.media.Image[] acquireEnvironmentalHdrCubeMap() -> acquireEnvironmentalHdrCubeMap
+    1:2:void finalize() -> finalize
+    1:1:void getColorCorrection(float[],int) -> getColorCorrection
+    1:1:float[] getEnvironmentalHdrAmbientSphericalHarmonics() -> getEnvironmentalHdrAmbientSphericalHarmonics
+    1:1:float[] getEnvironmentalHdrMainLightDirection() -> getEnvironmentalHdrMainLightDirection
+    1:1:float[] getEnvironmentalHdrMainLightIntensity() -> getEnvironmentalHdrMainLightIntensity
+    1:1:float getPixelIntensity() -> getPixelIntensity
+    1:1:com.google.ar.core.LightEstimate$State getState() -> getState
+    1:1:long getTimestamp() -> getTimestamp
+com.google.ar.core.LightEstimate$State -> com.google.ar.core.LightEstimate$State:
+    0:0:com.google.ar.core.LightEstimate$State[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.LightEstimate$State forNumber(int) -> forNumber
+    1:1:com.google.ar.core.LightEstimate$State valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.LightEstimate$State[] values() -> values
+com.google.ar.core.Mesh -> com.google.ar.core.Mesh:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:3:java.nio.IntBuffer getIndexList() -> getIndexList
+    1:1:int getIndexListSize() -> getIndexListSize
+    1:3:java.nio.FloatBuffer getVertexList() -> getVertexList
+    1:1:int getVertexListSize() -> getVertexListSize
+com.google.ar.core.Plane -> com.google.ar.core.Plane:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:1:com.google.ar.core.Pose getCenterPose() -> getCenterPose
+    1:1:float getExtentX() -> getExtentX
+    1:1:float getExtentZ() -> getExtentZ
+    1:1:java.nio.FloatBuffer getPolygon() -> getPolygon
+    1:1:com.google.ar.core.Plane getSubsumedBy() -> getSubsumedBy
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:com.google.ar.core.Plane$Type getType() -> getType
+    1:1:int hashCode() -> hashCode
+    1:1:boolean isPoseInExtents(com.google.ar.core.Pose) -> isPoseInExtents
+    1:1:boolean isPoseInPolygon(com.google.ar.core.Pose) -> isPoseInPolygon
+com.google.ar.core.Plane$Type -> com.google.ar.core.Plane$Type:
+    0:0:com.google.ar.core.Plane$Type[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Plane$Type forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Plane$Type valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Plane$Type[] values() -> values
+com.google.ar.core.PlaybackStatus -> com.google.ar.core.PlaybackStatus:
+    0:0:com.google.ar.core.PlaybackStatus[] $values() -> $values
+    1:5:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.PlaybackStatus forNumber(int) -> forNumber
+    1:1:com.google.ar.core.PlaybackStatus valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.PlaybackStatus[] values() -> values
+com.google.ar.core.Point -> com.google.ar.core.Point:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:2:com.google.ar.core.Point$OrientationMode getOrientationMode() -> getOrientationMode
+    1:1:com.google.ar.core.Pose getPose() -> getPose
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.Point$OrientationMode -> com.google.ar.core.Point$OrientationMode:
+    0:0:com.google.ar.core.Point$OrientationMode[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Point$OrientationMode forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Point$OrientationMode valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Point$OrientationMode[] values() -> values
+com.google.ar.core.PointCloud -> com.google.ar.core.PointCloud:
+    0:0:void <init>() -> <init>
+    1:1:void <init>(com.google.ar.core.Session,long) -> <init>
+    1:1:void close() -> close
+    1:2:void finalize() -> finalize
+    1:4:java.nio.IntBuffer getIds() -> getIds
+    1:4:java.nio.FloatBuffer getPoints() -> getPoints
+    1:2:long getTimestamp() -> getTimestamp
+    1:1:void release() -> release
+com.google.ar.core.Pose -> com.google.ar.core.Pose:
+    1:1:void <clinit>() -> <clinit>
+    0:0:void <init>(float[],com.google.ar.core.Quaternion) -> <init>
+    1:1:void <init>(float,float,float,float,float,float,float) -> <init>
+    1:1:void <init>(float[],float[]) -> <init>
+    1:5:com.google.ar.core.Pose compose(com.google.ar.core.Pose) -> compose
+    1:1:com.google.ar.core.Pose extractRotation() -> extractRotation
+    1:1:com.google.ar.core.Pose extractTranslation() -> extractTranslation
+    0:0:com.google.ar.core.Quaternion getQuaternion() -> getQuaternion
+    1:1:float[] getRotationQuaternion() -> getRotationQuaternion
+    2:2:void getRotationQuaternion(float[],int) -> getRotationQuaternion
+    1:1:float[] getTransformedAxis(int,float) -> getTransformedAxis
+    2:3:void getTransformedAxis(int,float,float[],int) -> getTransformedAxis
+    1:1:float[] getTranslation() -> getTranslation
+    2:2:void getTranslation(float[],int) -> getTranslation
+    1:1:float[] getXAxis() -> getXAxis
+    1:1:float[] getYAxis() -> getYAxis
+    1:1:float[] getZAxis() -> getZAxis
+    1:2:com.google.ar.core.Pose inverse() -> inverse
+    1:2:com.google.ar.core.Pose makeInterpolated(com.google.ar.core.Pose,com.google.ar.core.Pose,float) -> makeInterpolated
+    1:1:com.google.ar.core.Pose makeRotation(float,float,float,float) -> makeRotation
+    2:2:com.google.ar.core.Pose makeRotation(float[]) -> makeRotation
+    1:1:com.google.ar.core.Pose makeTranslation(float,float,float) -> makeTranslation
+    2:2:com.google.ar.core.Pose makeTranslation(float[]) -> makeTranslation
+    1:1:float qw() -> qw
+    1:1:float qx() -> qx
+    1:1:float qy() -> qy
+    1:1:float qz() -> qz
+    1:1:float[] rotateVector(float[]) -> rotateVector
+    2:2:void rotateVector(float[],int,float[],int) -> rotateVector
+    1:8:void toMatrix(float[],int) -> toMatrix
+    1:8:java.lang.String toString() -> toString
+    1:1:float[] transformPoint(float[]) -> transformPoint
+    2:3:void transformPoint(float[],int,float[],int) -> transformPoint
+    1:1:float tx() -> tx
+    1:1:float ty() -> ty
+    1:1:float tz() -> tz
+com.google.ar.core.Quaternion -> com.google.ar.core.Quaternion:
+    1:1:void <clinit>() -> <clinit>
+    1:1:void <init>() -> <init>
+    2:2:void <init>(float,float,float,float) -> <init>
+    3:3:void <init>(com.google.ar.core.Quaternion) -> <init>
+    0:0:void a(float,float,float,float) -> a
+    0:0:float b() -> b
+    0:0:float c() -> c
+    0:0:float d() -> d
+    0:0:float e() -> e
+    1:4:void f(float[],int) -> f
+    1:1:com.google.ar.core.Quaternion g() -> g
+    1:5:com.google.ar.core.Quaternion h(com.google.ar.core.Quaternion) -> h
+    1:13:com.google.ar.core.Quaternion i(com.google.ar.core.Quaternion,com.google.ar.core.Quaternion,float) -> i
+    1:6:void j(com.google.ar.core.Quaternion,float[],int,float[],int) -> j
+    1:9:void k(float[],int) -> k
+    1:1:java.lang.String toString() -> toString
+com.google.ar.core.RecordingConfig -> com.google.ar.core.RecordingConfig:
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.RecordingConfig addTrack(com.google.ar.core.Track) -> addTrack
+    1:2:void finalize() -> finalize
+    1:1:boolean getAutoStopOnPause() -> getAutoStopOnPause
+    1:1:java.lang.String getMp4DatasetFilePath() -> getMp4DatasetFilePath
+    1:2:android.net.Uri getMp4DatasetUri() -> getMp4DatasetUri
+    1:1:int getRecordingRotation() -> getRecordingRotation
+    1:1:com.google.ar.core.RecordingConfig setAutoStopOnPause(boolean) -> setAutoStopOnPause
+    1:1:com.google.ar.core.RecordingConfig setMp4DatasetFilePath(java.lang.String) -> setMp4DatasetFilePath
+    1:2:com.google.ar.core.RecordingConfig setMp4DatasetUri(android.net.Uri) -> setMp4DatasetUri
+    1:1:com.google.ar.core.RecordingConfig setRecordingRotation(int) -> setRecordingRotation
+com.google.ar.core.RecordingStatus -> com.google.ar.core.RecordingStatus:
+    0:0:com.google.ar.core.RecordingStatus[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.RecordingStatus forNumber(int) -> forNumber
+    1:1:com.google.ar.core.RecordingStatus valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.RecordingStatus[] values() -> values
+com.google.ar.core.ResolveAnchorOnRooftopFuture -> com.google.ar.core.ResolveAnchorOnRooftopFuture:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    0:0:com.google.ar.core.Anchor a(long,com.google.ar.core.Session) -> a
+    1:1:boolean cancel() -> cancel
+    1:1:com.google.ar.core.Anchor getResultAnchor() -> getResultAnchor
+    1:2:com.google.ar.core.Anchor$RooftopAnchorState getResultRooftopAnchorState() -> getResultRooftopAnchorState
+    1:1:com.google.ar.core.FutureState getState() -> getState
+    1:1:com.google.ar.core.Anchor makeAnchor(long,com.google.ar.core.Session) -> makeAnchor
+com.google.ar.core.ResolveAnchorOnRooftopFuture$CallbackWrapper -> com.google.ar.core.ResolveAnchorOnRooftopFuture$CallbackWrapper:
+    1:2:void <init>(com.google.ar.core.Session,java.util.function.BiConsumer) -> <init>
+    1:6:void accept(long,int) -> accept
+com.google.ar.core.ResolveAnchorOnTerrainFuture -> com.google.ar.core.ResolveAnchorOnTerrainFuture:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    0:0:com.google.ar.core.Anchor a(long,com.google.ar.core.Session) -> a
+    1:1:boolean cancel() -> cancel
+    1:1:com.google.ar.core.Anchor getResultAnchor() -> getResultAnchor
+    1:2:com.google.ar.core.Anchor$TerrainAnchorState getResultTerrainAnchorState() -> getResultTerrainAnchorState
+    1:1:com.google.ar.core.FutureState getState() -> getState
+    1:1:com.google.ar.core.Anchor makeAnchor(long,com.google.ar.core.Session) -> makeAnchor
+com.google.ar.core.ResolveAnchorOnTerrainFuture$CallbackWrapper -> com.google.ar.core.ResolveAnchorOnTerrainFuture$CallbackWrapper:
+    1:2:void <init>(com.google.ar.core.Session,java.util.function.BiConsumer) -> <init>
+    1:6:void accept(long,int) -> accept
+com.google.ar.core.ResolveCloudAnchorFuture -> com.google.ar.core.ResolveCloudAnchorFuture:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    0:0:com.google.ar.core.Anchor a(long,com.google.ar.core.Session) -> a
+    1:1:boolean cancel() -> cancel
+    1:1:com.google.ar.core.Anchor getResultAnchor() -> getResultAnchor
+    1:2:com.google.ar.core.Anchor$CloudAnchorState getResultCloudAnchorState() -> getResultCloudAnchorState
+    1:1:com.google.ar.core.FutureState getState() -> getState
+    1:1:com.google.ar.core.Anchor makeAnchor(long,com.google.ar.core.Session) -> makeAnchor
+com.google.ar.core.ResolveCloudAnchorFuture$CallbackWrapper -> com.google.ar.core.ResolveCloudAnchorFuture$CallbackWrapper:
+    1:1:void <init>(com.google.ar.core.Session,java.util.function.BiConsumer) -> <init>
+    1:6:void accept(long,int) -> accept
+com.google.ar.core.SemanticLabel -> com.google.ar.core.SemanticLabel:
+    0:0:com.google.ar.core.SemanticLabel[] $values() -> $values
+    1:13:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.SemanticLabel forNumber(int) -> forNumber
+    1:1:com.google.ar.core.SemanticLabel valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.SemanticLabel[] values() -> values
+com.google.ar.core.Session -> com.google.ar.core.Session:
+    1:1:void <init>() -> <init>
+    2:3:void <init>(long) -> <init>
+    4:4:void <init>(android.content.Context) -> <init>
+    5:15:void <init>(android.content.Context,java.util.Set) -> <init>
+    1:3:com.google.ar.core.VpsAvailabilityFuture checkVpsAvailabilityAsync(double,double,java.util.function.Consumer) -> checkVpsAvailabilityAsync
+    1:1:void close() -> close
+    1:1:void configure(com.google.ar.core.Config) -> configure
+    1:4:java.util.Collection convertNativeAnchorsToCollection(long[]) -> convertNativeAnchorsToCollection
+    1:5:java.util.List convertNativeCameraConfigsToCollection(long[]) -> convertNativeCameraConfigsToCollection
+    1:4:java.util.Collection convertNativeTrackDataToCollection(long[]) -> convertNativeTrackDataToCollection
+    1:5:java.util.Collection convertNativeTrackablesToCollection(java.lang.Class,long[]) -> convertNativeTrackablesToCollection
+    1:2:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:com.google.ar.core.Session createForSharedCamera(android.content.Context) -> createForSharedCamera
+    1:7:com.google.ar.core.Trackable createTrackable(long) -> createTrackable
+    1:2:java.nio.ByteBuffer directByteBufferOrDefault(java.nio.ByteBuffer) -> directByteBufferOrDefault
+    1:2:com.google.ar.core.Session$FeatureMapQuality estimateFeatureMapQualityForHosting(com.google.ar.core.Pose) -> estimateFeatureMapQualityForHosting
+    1:2:void finalize() -> finalize
+    1:1:java.util.Collection getAllAnchors() -> getAllAnchors
+    1:4:java.util.Collection getAllTrackables(java.lang.Class) -> getAllTrackables
+    1:2:com.google.ar.core.CameraConfig getCameraConfig() -> getCameraConfig
+    1:2:com.google.ar.core.Config getConfig() -> getConfig
+    3:3:void getConfig(com.google.ar.core.Config) -> getConfig
+    1:1:com.google.ar.core.Earth getEarth() -> getEarth
+    1:1:com.google.ar.core.PlaybackStatus getPlaybackStatus() -> getPlaybackStatus
+    1:1:com.google.ar.core.RecordingStatus getRecordingStatus() -> getRecordingStatus
+    1:1:com.google.ar.core.SharedCamera getSharedCamera() -> getSharedCamera
+    1:2:java.util.List getSupportedCameraConfigs() -> getSupportedCameraConfigs
+    3:9:java.util.List getSupportedCameraConfigs(com.google.ar.core.CameraConfigFilter) -> getSupportedCameraConfigs
+    1:2:com.google.ar.core.Anchor hostCloudAnchor(com.google.ar.core.Anchor) -> hostCloudAnchor
+    1:4:com.google.ar.core.HostCloudAnchorFuture hostCloudAnchorAsync(com.google.ar.core.Anchor,int,java.util.function.BiConsumer) -> hostCloudAnchorAsync
+    1:3:com.google.ar.core.Anchor hostCloudAnchorWithTtl(com.google.ar.core.Anchor,int) -> hostCloudAnchorWithTtl
+    1:1:boolean isDepthModeSupported(com.google.ar.core.Config$DepthMode) -> isDepthModeSupported
+    1:1:boolean isGeospatialModeSupported(com.google.ar.core.Config$GeospatialMode) -> isGeospatialModeSupported
+    1:1:boolean isImageStabilizationModeSupported(com.google.ar.core.Config$ImageStabilizationMode) -> isImageStabilizationModeSupported
+    1:1:boolean isSemanticModeSupported(com.google.ar.core.Config$SemanticMode) -> isSemanticModeSupported
+    0:0:boolean isSharedCameraUsed() -> isSharedCameraUsed
+    1:1:boolean isSupported(com.google.ar.core.Config) -> isSupported
+    1:2:void loadDynamicSymbolsAfterSessionCreate() -> loadDynamicSymbolsAfterSessionCreate
+    1:2:void pause() -> pause
+    1:1:void pauseSharedCameraIfInUse() -> pauseSharedCameraIfInUse
+    1:2:com.google.ar.core.Anchor resolveCloudAnchor(java.lang.String) -> resolveCloudAnchor
+    1:3:com.google.ar.core.ResolveCloudAnchorFuture resolveCloudAnchorAsync(java.lang.String,java.util.function.BiConsumer) -> resolveCloudAnchorAsync
+    1:1:void resume() -> resume
+    1:1:void setCameraConfig(com.google.ar.core.CameraConfig) -> setCameraConfig
+    1:1:void setCameraTextureName(int) -> setCameraTextureName
+    1:2:void setCameraTextureNames(int[]) -> setCameraTextureNames
+    1:1:void setDisplayGeometry(int,int,int) -> setDisplayGeometry
+    1:1:void setPlaybackDataset(java.lang.String) -> setPlaybackDataset
+    1:1:void setPlaybackDatasetUri(android.net.Uri) -> setPlaybackDatasetUri
+    1:2:void startRecording(com.google.ar.core.RecordingConfig) -> startRecording
+    1:1:void stopRecording() -> stopRecording
+    1:1:void throwExceptionFromArStatus(int) -> throwExceptionFromArStatus
+    2:16:void throwExceptionFromArStatus(java.lang.String,int,java.lang.String[],int[]) -> throwExceptionFromArStatus
+    1:2:com.google.ar.core.Frame update() -> update
+com.google.ar.core.Session$Feature -> com.google.ar.core.Session$Feature:
+    0:0:com.google.ar.core.Session$Feature[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:1:com.google.ar.core.Session$Feature valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Session$Feature[] values() -> values
+com.google.ar.core.Session$FeatureMapQuality -> com.google.ar.core.Session$FeatureMapQuality:
+    0:0:com.google.ar.core.Session$FeatureMapQuality[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.Session$FeatureMapQuality forNumber(int) -> forNumber
+    1:1:com.google.ar.core.Session$FeatureMapQuality valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.Session$FeatureMapQuality[] values() -> values
+com.google.ar.core.SessionCreateJniHelper -> com.google.ar.core.SessionCreateJniHelper:
+    1:11:boolean checkApkSignature(android.content.Context) -> checkApkSignature
+    1:3:int getArCoreApkVersionCode(android.content.Context) -> getArCoreApkVersionCode
+    1:6:int getMinApkVersion(android.content.Context) -> getMinApkVersion
+com.google.ar.core.SharedCamera -> com.google.ar.core.SharedCamera:
+    1:5:void <init>(com.google.ar.core.Session) -> <init>
+    0:0:void a(android.media.ImageReader) -> a
+    0:0:void b() -> b
+    0:0:void c() -> c
+    1:2:void close() -> close
+    1:1:android.hardware.camera2.CameraDevice$StateCallback createARDeviceStateCallback(android.hardware.camera2.CameraDevice$StateCallback,android.os.Handler) -> createARDeviceStateCallback
+    1:1:android.hardware.camera2.CameraCaptureSession$StateCallback createARSessionStateCallback(android.hardware.camera2.CameraCaptureSession$StateCallback,android.os.Handler) -> createARSessionStateCallback
+    0:0:void d(android.hardware.camera2.CameraDevice) -> d
+    0:0:void e(android.hardware.camera2.CameraDevice) -> e
+    0:0:void f(android.hardware.camera2.CameraDevice) -> f
+    0:0:void g(android.hardware.camera2.CameraCaptureSession) -> g
+    1:5:java.util.List getArCoreSurfaces() -> getArCoreSurfaces
+    1:2:android.media.ImageReader getCpuImageReader() -> getCpuImageReader
+    1:2:android.media.ImageReader getCpuImageReaderMotionTracking() -> getCpuImageReaderMotionTracking
+    1:2:android.view.Surface getGpuSurface() -> getGpuSurface
+    1:2:android.graphics.SurfaceTexture getGpuSurfaceTexture() -> getGpuSurfaceTexture
+    1:1:android.graphics.SurfaceTexture getSurfaceTexture() -> getSurfaceTexture
+    0:0:void h(android.hardware.camera2.CameraCaptureSession) -> h
+    0:0:void i(android.hardware.camera2.CameraCaptureSession) -> i
+    0:0:void j(android.hardware.camera2.CameraCaptureSession) -> j
+    0:0:void k(android.hardware.camera2.CameraCaptureSession) -> k
+    0:0:android.graphics.SurfaceTexture l() -> l
+    1:2:void lambda$setDummyOnImageAvailableListener$0(android.media.ImageReader) -> lambda$setDummyOnImageAvailableListener$0
+    0:0:android.view.Surface m() -> m
+    0:0:com.google.ar.core.ap n() -> n
+    1:1:void onCaptureSessionActive(android.hardware.camera2.CameraCaptureSession) -> onCaptureSessionActive
+    1:1:void onCaptureSessionClosed(android.hardware.camera2.CameraCaptureSession) -> onCaptureSessionClosed
+    1:1:void onCaptureSessionConfigureFailed(android.hardware.camera2.CameraCaptureSession) -> onCaptureSessionConfigureFailed
+    1:1:void onCaptureSessionConfigured(android.hardware.camera2.CameraCaptureSession) -> onCaptureSessionConfigured
+    1:1:void onCaptureSessionReady(android.hardware.camera2.CameraCaptureSession) -> onCaptureSessionReady
+    1:1:void onDeviceClosed(android.hardware.camera2.CameraDevice) -> onDeviceClosed
+    1:2:void onDeviceDisconnected(android.hardware.camera2.CameraDevice) -> onDeviceDisconnected
+    1:2:void onDeviceOpened(android.hardware.camera2.CameraDevice) -> onDeviceOpened
+    1:2:void pause() -> pause
+    1:2:void setAppSurfaces(java.lang.String,java.util.List) -> setAppSurfaces
+    1:1:void setCaptureCallback(android.hardware.camera2.CameraCaptureSession$CaptureCallback,android.os.Handler) -> setCaptureCallback
+    1:2:void setDummyListenerToAvoidImageBufferStarvation() -> setDummyListenerToAvoidImageBufferStarvation
+    1:1:void setDummyOnImageAvailableListener(android.media.ImageReader) -> setDummyOnImageAvailableListener
+com.google.ar.core.StreetscapeGeometry -> com.google.ar.core.StreetscapeGeometry:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:1:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:1:java.util.Collection getAnchors() -> getAnchors
+    1:2:com.google.ar.core.Mesh getMesh() -> getMesh
+    1:1:com.google.ar.core.Pose getMeshPose() -> getMeshPose
+    1:1:com.google.ar.core.StreetscapeGeometry$Quality getQuality() -> getQuality
+    1:1:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:com.google.ar.core.StreetscapeGeometry$Type getType() -> getType
+    1:1:int hashCode() -> hashCode
+com.google.ar.core.StreetscapeGeometry$Quality -> com.google.ar.core.StreetscapeGeometry$Quality:
+    0:0:com.google.ar.core.StreetscapeGeometry$Quality[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.StreetscapeGeometry$Quality forNumber(int) -> forNumber
+    1:1:com.google.ar.core.StreetscapeGeometry$Quality valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.StreetscapeGeometry$Quality[] values() -> values
+com.google.ar.core.StreetscapeGeometry$Type -> com.google.ar.core.StreetscapeGeometry$Type:
+    0:0:com.google.ar.core.StreetscapeGeometry$Type[] $values() -> $values
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.StreetscapeGeometry$Type forNumber(int) -> forNumber
+    1:1:com.google.ar.core.StreetscapeGeometry$Type valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.StreetscapeGeometry$Type[] values() -> values
+com.google.ar.core.Track -> com.google.ar.core.Track:
+    0:0:void <init>() -> <init>
+    1:2:void <init>(com.google.ar.core.Session) -> <init>
+    1:2:void finalize() -> finalize
+    1:4:com.google.ar.core.Track setId(java.util.UUID) -> setId
+    1:4:com.google.ar.core.Track setMetadata(java.nio.ByteBuffer) -> setMetadata
+    1:1:com.google.ar.core.Track setMimeType(java.lang.String) -> setMimeType
+com.google.ar.core.TrackData -> com.google.ar.core.TrackData:
+    1:1:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:void close() -> close
+    1:2:void finalize() -> finalize
+    1:1:java.nio.ByteBuffer getData() -> getData
+    1:1:long getFrameTimestamp() -> getFrameTimestamp
+    1:1:void release() -> release
+com.google.ar.core.TrackableBase -> com.google.ar.core.TrackableBase:
+    0:0:void <init>(long,com.google.ar.core.Session) -> <init>
+    1:1:com.google.ar.core.Anchor createAnchor(com.google.ar.core.Pose) -> createAnchor
+    1:2:boolean equals(java.lang.Object) -> equals
+    1:2:void finalize() -> finalize
+    1:2:java.util.Collection getAnchors() -> getAnchors
+    1:2:com.google.ar.core.TrackingState getTrackingState() -> getTrackingState
+    1:1:int hashCode() -> hashCode
+    1:1:int internalGetType(long,long) -> internalGetType
+    1:1:void internalReleaseNativeHandle(long,long) -> internalReleaseNativeHandle
+com.google.ar.core.TrackingFailureReason -> com.google.ar.core.TrackingFailureReason:
+    0:0:com.google.ar.core.TrackingFailureReason[] $values() -> $values
+    1:7:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.TrackingFailureReason forNumber(int) -> forNumber
+    1:1:com.google.ar.core.TrackingFailureReason valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.TrackingFailureReason[] values() -> values
+com.google.ar.core.TrackingState -> com.google.ar.core.TrackingState:
+    0:0:com.google.ar.core.TrackingState[] $values() -> $values
+    1:4:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.TrackingState forNumber(int) -> forNumber
+    1:1:com.google.ar.core.TrackingState valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.TrackingState[] values() -> values
+com.google.ar.core.VpsAvailability -> com.google.ar.core.VpsAvailability:
+    0:0:com.google.ar.core.VpsAvailability[] $values() -> $values
+    1:8:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int) -> <init>
+    1:4:com.google.ar.core.VpsAvailability forNumber(int) -> forNumber
+    1:1:com.google.ar.core.VpsAvailability valueOf(java.lang.String) -> valueOf
+    1:1:com.google.ar.core.VpsAvailability[] values() -> values
+com.google.ar.core.VpsAvailabilityFuture -> com.google.ar.core.VpsAvailabilityFuture:
+    1:1:void <init>(com.google.ar.core.Session,long,long) -> <init>
+    1:1:boolean cancel() -> cancel
+    1:1:com.google.ar.core.VpsAvailability getResult() -> getResult
+    1:1:com.google.ar.core.FutureState getState() -> getState
+com.google.ar.core.VpsAvailabilityFuture$CallbackWrapper -> com.google.ar.core.VpsAvailabilityFuture$CallbackWrapper:
+    0:0:void <init>(java.util.function.Consumer) -> <init>
+    1:1:void accept(int) -> accept
+com.google.ar.core.a -> com.google.ar.core.a:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isUnknown() -> isUnknown
+com.google.ar.core.aa -> com.google.ar.core.aa:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.x,android.content.Context,com.google.ar.core.h) -> <init>
+    1:5:void run() -> run
+com.google.ar.core.ab -> com.google.ar.core.ab:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:2:void <init>(com.google.ar.core.x,com.google.ar.core.v) -> <init>
+    0:0:void onActiveChanged(int,boolean) -> onActiveChanged
+    0:0:void onBadgingChanged(int) -> onBadgingChanged
+    1:2:void onCreated(int) -> onCreated
+    1:4:void onFinished(int,boolean) -> onFinished
+    0:0:void onProgressChanged(int,float) -> onProgressChanged
+com.google.ar.core.ac -> com.google.ar.core.ac:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.x,com.google.ar.core.v) -> <init>
+    1:8:void onReceive(android.content.Context,android.content.Intent) -> onReceive
+com.google.ar.core.ad -> com.google.ar.core.ad:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.af,java.util.concurrent.atomic.AtomicBoolean,com.google.ar.core.v,android.app.Activity) -> <init>
+    1:15:void b(android.os.Bundle) -> b
+    0:0:void c(android.os.Bundle) -> c
+com.google.ar.core.ae -> com.google.ar.core.ae:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.af,java.util.concurrent.atomic.AtomicBoolean,android.app.Activity,com.google.ar.core.v) -> <init>
+    1:3:void run() -> run
+com.google.ar.core.af -> com.google.ar.core.af:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.x,android.app.Activity,com.google.ar.core.v) -> <init>
+    1:8:void run() -> run
+com.google.ar.core.ag -> com.google.ar.core.ag:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>() -> <init>
+com.google.ar.core.ah -> com.google.ar.core.ah:
+# {"id":"sourceFile","fileName":"Session.java"}
+    1:32:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int,java.lang.Class) -> <init>
+    2:2:void <init>(java.lang.String,int,int,java.lang.Class,java.lang.String) -> <init>
+    1:1:com.google.ar.core.ah[] values() -> values
+com.google.ar.core.ai -> com.google.ar.core.ai:
+# {"id":"sourceFile","fileName":"Session.java"}
+    1:10:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int,int,java.lang.Class) -> <init>
+    1:2:com.google.ar.core.ai a(java.lang.Class) -> a
+    1:1:com.google.ar.core.ai[] values() -> values
+com.google.ar.core.aj -> com.google.ar.core.aj:
+# {"id":"sourceFile","fileName":"SetupContentResolver.java"}
+    1:21:android.app.PendingIntent a(android.content.Context) -> a
+com.google.ar.core.ak -> com.google.ar.core.ak:
+    0:0:void <init>(java.lang.Object,java.lang.Object,int) -> <init>
+    0:0:void <init>(java.util.function.Consumer,com.google.ar.core.ArCoreApk$Availability,int) -> <init>
+    1:17:void run() -> run
+com.google.ar.core.al -> com.google.ar.core.al:
+    0:0:void <init>(android.hardware.camera2.CameraDevice$StateCallback,android.hardware.camera2.CameraDevice,int) -> <init>
+    1:1:void run() -> run
+com.google.ar.core.am -> com.google.ar.core.am:
+# {"id":"sourceFile","fileName":"SharedCamera.java"}
+    1:1:void <init>(com.google.ar.core.SharedCamera,android.os.Handler,android.hardware.camera2.CameraDevice$StateCallback) -> <init>
+    1:2:void onClosed(android.hardware.camera2.CameraDevice) -> onClosed
+    1:2:void onDisconnected(android.hardware.camera2.CameraDevice) -> onDisconnected
+    1:2:void onError(android.hardware.camera2.CameraDevice,int) -> onError
+    1:5:void onOpened(android.hardware.camera2.CameraDevice) -> onOpened
+com.google.ar.core.an -> com.google.ar.core.an:
+# {"id":"sourceFile","fileName":"SharedCamera.java"}
+    1:1:void <init>(com.google.ar.core.SharedCamera,android.os.Handler,android.hardware.camera2.CameraCaptureSession$StateCallback) -> <init>
+    1:2:void onActive(android.hardware.camera2.CameraCaptureSession) -> onActive
+    1:2:void onClosed(android.hardware.camera2.CameraCaptureSession) -> onClosed
+    1:2:void onConfigureFailed(android.hardware.camera2.CameraCaptureSession) -> onConfigureFailed
+    1:4:void onConfigured(android.hardware.camera2.CameraCaptureSession) -> onConfigured
+    1:2:void onReady(android.hardware.camera2.CameraCaptureSession) -> onReady
+com.google.ar.core.ao -> com.google.ar.core.ao:
+    0:0:void <clinit>() -> <clinit>
+    0:0:void onImageAvailable(android.media.ImageReader) -> onImageAvailable
+com.google.ar.core.ap -> com.google.ar.core.ap:
+# {"id":"sourceFile","fileName":"SharedCamera.java"}
+    2:2:void <init>(byte[]) -> <init>
+    0:0:android.hardware.camera2.CameraDevice a() -> a
+    0:0:void b(android.hardware.camera2.CameraDevice) -> b
+    1:1:void c(java.lang.String,java.util.List) -> c
+    0:0:android.graphics.SurfaceTexture d() -> d
+    0:0:void e(android.graphics.SurfaceTexture) -> e
+    0:0:android.view.Surface f() -> f
+    0:0:void g(android.view.Surface) -> g
+com.google.ar.core.b -> com.google.ar.core.b:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isTransient() -> isTransient
+    0:0:boolean isUnknown() -> isUnknown
+com.google.ar.core.c -> com.google.ar.core.c:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isUnknown() -> isUnknown
+com.google.ar.core.d -> com.google.ar.core.d:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isUnsupported() -> isUnsupported
+com.google.ar.core.dependencies.a -> com.google.ar.core.dependencies.a:
+# {"id":"sourceFile","fileName":"VisibleImage.java"}
+    1:1:void <init>() -> <init>
+com.google.ar.core.dependencies.b -> com.google.ar.core.dependencies.b:
+# {"id":"sourceFile","fileName":"VisibleImage.java"}
+    1:1:void <init>() -> <init>
+com.google.ar.core.dependencies.c -> com.google.ar.core.dependencies.c:
+# {"id":"sourceFile","fileName":"BaseProxy.java"}
+    0:0:void <init>(android.os.IBinder,java.lang.String) -> <init>
+    1:2:android.os.Parcel a() -> a
+    0:0:android.os.IBinder asBinder() -> asBinder
+    1:7:android.os.Parcel b(int,android.os.Parcel) -> b
+    1:3:void c(int,android.os.Parcel) -> c
+com.google.ar.core.dependencies.d -> com.google.ar.core.dependencies.d:
+# {"id":"sourceFile","fileName":"BaseStub.java"}
+    1:2:void <init>(java.lang.String) -> <init>
+    0:0:boolean a(int,android.os.Parcel) -> a
+    0:0:android.os.IBinder asBinder() -> asBinder
+    1:3:boolean onTransact(int,android.os.Parcel,android.os.Parcel,int) -> onTransact
+com.google.ar.core.dependencies.e -> com.google.ar.core.dependencies.e:
+# {"id":"sourceFile","fileName":"Codecs.java"}
+    1:1:void <clinit>() -> <clinit>
+    1:2:android.os.Parcelable a(android.os.Parcel,android.os.Parcelable$Creator) -> a
+    1:2:void b(android.os.Parcel,android.os.Parcelable) -> b
+    1:2:void c(android.os.Parcel,android.os.IInterface) -> c
+    1:2:void d(android.os.Parcel) -> d
+com.google.ar.core.dependencies.f -> com.google.ar.core.dependencies.f:
+# {"id":"sourceFile","fileName":"IInstallService.java"}
+    1:1:void <init>(android.os.IBinder) -> <init>
+    1:6:void d(java.lang.String,java.util.List,android.os.Bundle,com.google.ar.core.dependencies.j) -> d
+    1:5:void e(java.lang.String,android.os.Bundle,com.google.ar.core.dependencies.j) -> e
+com.google.ar.core.dependencies.g -> com.google.ar.core.dependencies.g:
+# {"id":"sourceFile","fileName":"IInstallService.java"}
+    1:2:com.google.ar.core.dependencies.h b(android.os.IBinder) -> b
+com.google.ar.core.dependencies.h -> com.google.ar.core.dependencies.h:
+# {"id":"sourceFile","fileName":"IInstallService.java"}
+com.google.ar.core.dependencies.i -> com.google.ar.core.dependencies.i:
+# {"id":"sourceFile","fileName":"IInstallServiceCallback.java"}
+    1:1:void <init>() -> <init>
+    1:8:boolean a(int,android.os.Parcel) -> a
+com.google.ar.core.dependencies.j -> com.google.ar.core.dependencies.j:
+# {"id":"sourceFile","fileName":"IInstallServiceCallback.java"}
+com.google.ar.core.e -> com.google.ar.core.e:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isSupported() -> isSupported
+com.google.ar.core.exceptions.AnchorNotSupportedForHostingException -> com.google.ar.core.exceptions.AnchorNotSupportedForHostingException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.CameraNotAvailableException -> com.google.ar.core.exceptions.CameraNotAvailableException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.CloudAnchorsNotConfiguredException -> com.google.ar.core.exceptions.CloudAnchorsNotConfiguredException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.DataInvalidFormatException -> com.google.ar.core.exceptions.DataInvalidFormatException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.DataUnsupportedVersionException -> com.google.ar.core.exceptions.DataUnsupportedVersionException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.DeadlineExceededException -> com.google.ar.core.exceptions.DeadlineExceededException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.FatalException -> com.google.ar.core.exceptions.FatalException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+    3:3:void <init>(java.lang.String,java.lang.Throwable) -> <init>
+com.google.ar.core.exceptions.FineLocationPermissionNotGrantedException -> com.google.ar.core.exceptions.FineLocationPermissionNotGrantedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.GooglePlayServicesLocationLibraryNotLinkedException -> com.google.ar.core.exceptions.GooglePlayServicesLocationLibraryNotLinkedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.ImageInsufficientQualityException -> com.google.ar.core.exceptions.ImageInsufficientQualityException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.MetadataNotFoundException -> com.google.ar.core.exceptions.MetadataNotFoundException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.MissingGlContextException -> com.google.ar.core.exceptions.MissingGlContextException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.NotTrackingException -> com.google.ar.core.exceptions.NotTrackingException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.NotYetAvailableException -> com.google.ar.core.exceptions.NotYetAvailableException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.PlaybackFailedException -> com.google.ar.core.exceptions.PlaybackFailedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.RecordingFailedException -> com.google.ar.core.exceptions.RecordingFailedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.ResourceExhaustedException -> com.google.ar.core.exceptions.ResourceExhaustedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.SessionNotPausedException -> com.google.ar.core.exceptions.SessionNotPausedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.SessionPausedException -> com.google.ar.core.exceptions.SessionPausedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.SessionUnsupportedException -> com.google.ar.core.exceptions.SessionUnsupportedException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.TextureNotSetException -> com.google.ar.core.exceptions.TextureNotSetException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableApkTooOldException -> com.google.ar.core.exceptions.UnavailableApkTooOldException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableArcoreNotInstalledException -> com.google.ar.core.exceptions.UnavailableArcoreNotInstalledException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableDeviceNotCompatibleException -> com.google.ar.core.exceptions.UnavailableDeviceNotCompatibleException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableException -> com.google.ar.core.exceptions.UnavailableException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableSdkTooOldException -> com.google.ar.core.exceptions.UnavailableSdkTooOldException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnavailableUserDeclinedInstallationException -> com.google.ar.core.exceptions.UnavailableUserDeclinedInstallationException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.exceptions.UnsupportedConfigurationException -> com.google.ar.core.exceptions.UnsupportedConfigurationException:
+    1:1:void <init>() -> <init>
+    2:2:void <init>(java.lang.String) -> <init>
+com.google.ar.core.f -> com.google.ar.core.f:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isSupported() -> isSupported
+com.google.ar.core.g -> com.google.ar.core.g:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+    1:1:void <init>() -> <init>
+    0:0:boolean isSupported() -> isSupported
+com.google.ar.core.h -> com.google.ar.core.h:
+# {"id":"sourceFile","fileName":"ArCoreApk.java"}
+com.google.ar.core.i -> com.google.ar.core.i:
+# {"id":"sourceFile","fileName":"ArCoreApkImpl.java"}
+    1:1:void <init>(com.google.ar.core.k) -> <init>
+    1:3:void a(com.google.ar.core.ArCoreApk$Availability) -> a
+com.google.ar.core.j -> com.google.ar.core.j:
+# {"id":"sourceFile","fileName":"ArCoreApkImpl.java"}
+    1:1:void <init>(com.google.ar.core.k,java.util.function.Consumer) -> <init>
+    1:1:void a(com.google.ar.core.ArCoreApk$Availability) -> a
+com.google.ar.core.k -> com.google.ar.core.k:
+# {"id":"sourceFile","fileName":"ArCoreApkImpl.java"}
+    1:1:void <clinit>() -> <clinit>
+    1:1:void <init>() -> <init>
+    0:0:com.google.ar.core.k a() -> a
+    0:2:com.google.ar.core.x b(android.content.Context) -> b
+    1:1:void c() -> c
+    1:8:com.google.ar.core.ArCoreApk$Availability checkAvailability(android.content.Context) -> checkAvailability
+    1:2:void checkAvailabilityAsync(android.content.Context,java.util.function.Consumer) -> checkAvailabilityAsync
+    1:3:boolean d(android.content.Context) -> d
+    0:0:android.os.Handler e() -> e
+    0:0:void f(com.google.ar.core.ArCoreApk$Availability) -> f
+    0:0:void g() -> g
+    1:16:void h(android.content.Context,com.google.ar.core.h) -> h
+    1:1:boolean i(android.content.Context) -> i
+    0:0:boolean j() -> j
+    1:3:int k(android.content.Context) -> k
+    0:17:void l(android.content.Context) -> l
+    1:10:com.google.ar.core.ArCoreApk$InstallStatus m(android.app.Activity) -> m
+    1:5:com.google.ar.core.ArCoreApk$InstallStatus requestInstall(android.app.Activity,boolean) -> requestInstall
+    6:26:com.google.ar.core.ArCoreApk$InstallStatus requestInstall(android.app.Activity,boolean,com.google.ar.core.ArCoreApk$InstallBehavior,com.google.ar.core.ArCoreApk$UserMessageType) -> requestInstall
+com.google.ar.core.l -> com.google.ar.core.l:
+    0:0:void <init>(java.util.function.Consumer) -> <init>
+    1:1:void run() -> run
+com.google.ar.core.m -> com.google.ar.core.m:
+    0:0:void <init>(long,long) -> <init>
+    0:0:void accept(java.lang.Object) -> accept
+com.google.ar.core.n -> com.google.ar.core.n:
+# {"id":"sourceFile","fileName":"ArImage.java"}
+    1:1:void <init>(com.google.ar.core.ArImage,long,int) -> <init>
+    1:2:java.nio.ByteBuffer getBuffer() -> getBuffer
+    1:2:int getPixelStride() -> getPixelStride
+    1:2:int getRowStride() -> getRowStride
+com.google.ar.core.o -> com.google.ar.core.o:
+# {"id":"sourceFile","fileName":"FaceCache.java"}
+    1:1:void <init>(com.google.ar.core.p) -> <init>
+    1:1:boolean removeEldestEntry(java.util.Map$Entry) -> removeEldestEntry
+com.google.ar.core.p -> com.google.ar.core.p:
+# {"id":"sourceFile","fileName":"FaceCache.java"}
+    1:1:void <init>() -> <init>
+    0:3:com.google.ar.core.AugmentedFace a(long,com.google.ar.core.Session) -> a
+    1:4:java.lang.String b(byte,int,java.lang.String) -> b
+com.google.ar.core.q -> com.google.ar.core.q:
+# {"id":"sourceFile","fileName":"ImageMetadata.java"}
+    0:0:void <init>() -> <init>
+com.google.ar.core.r -> com.google.ar.core.r:
+# {"id":"sourceFile","fileName":"InstallActivity.java"}
+    1:1:void <init>(com.google.ar.core.InstallActivity,java.util.concurrent.atomic.AtomicReference) -> <init>
+    1:1:void a(com.google.ar.core.ArCoreApk$Availability) -> a
+com.google.ar.core.s -> com.google.ar.core.s:
+# {"id":"sourceFile","fileName":"InstallActivity.java"}
+    1:1:void <init>(com.google.ar.core.InstallActivity,int,byte[]) -> <init>
+    2:2:void <init>(com.google.ar.core.InstallActivity,int) -> <init>
+    1:3:void onClick(android.view.View) -> onClick
+com.google.ar.core.t -> com.google.ar.core.t:
+# {"id":"sourceFile","fileName":"InstallActivity.java"}
+    1:1:void <init>(com.google.ar.core.InstallActivity,int,int,int) -> <init>
+    1:4:void onAnimationUpdate(android.animation.ValueAnimator) -> onAnimationUpdate
+com.google.ar.core.u -> com.google.ar.core.u:
+# {"id":"sourceFile","fileName":"InstallActivity.java"}
+    1:1:void <init>(com.google.ar.core.InstallActivity) -> <init>
+    1:1:void onAnimationEnd(android.animation.Animator) -> onAnimationEnd
+com.google.ar.core.v -> com.google.ar.core.v:
+# {"id":"sourceFile","fileName":"InstallActivity.java"}
+    1:1:void <init>(com.google.ar.core.InstallActivity) -> <init>
+    1:9:void a(com.google.ar.core.w) -> a
+    1:4:void b(java.lang.Exception) -> b
+com.google.ar.core.w -> com.google.ar.core.w:
+# {"id":"sourceFile","fileName":"InstallService.java"}
+    1:3:void <clinit>() -> <clinit>
+    1:1:void <init>(java.lang.String,int) -> <init>
+    1:1:com.google.ar.core.w[] values() -> values
+com.google.ar.core.x -> com.google.ar.core.x:
+# {"id":"sourceFile","fileName":"InstallService.java"}
+    1:2:void <init>(byte[]) -> <init>
+    0:4:void a(android.content.Context) -> a
+    0:4:void b() -> b
+    0:3:void c(android.content.Context,com.google.ar.core.h) -> c
+    0:0:void d(android.os.IBinder) -> d
+    0:0:void e() -> e
+    0:0:com.google.ar.core.dependencies.h f() -> f
+    0:0:android.content.pm.PackageInstaller g() -> g
+    1:10:void h(android.app.Activity,com.google.ar.core.v) -> h
+    0:0:void i(android.app.Activity,com.google.ar.core.v) -> i
+    0:0:void j(android.app.Activity,android.os.Bundle,com.google.ar.core.v) -> j
+    1:2:android.os.Bundle k() -> k
+    0:4:void l(android.os.IBinder) -> l
+    1:1:void m() -> m
+    0:4:void n(java.lang.Runnable) -> n
+    1:8:void o(android.app.Activity,com.google.ar.core.v) -> o
+    1:7:void p(android.app.Activity,android.os.Bundle,com.google.ar.core.v) -> p
+com.google.ar.core.y -> com.google.ar.core.y:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.x) -> <init>
+    1:1:void onServiceConnected(android.content.ComponentName,android.os.IBinder) -> onServiceConnected
+    1:1:void onServiceDisconnected(android.content.ComponentName) -> onServiceDisconnected
+com.google.ar.core.z -> com.google.ar.core.z:
+# {"id":"sourceFile","fileName":"InstallServiceImpl.java"}
+    1:1:void <init>(com.google.ar.core.aa,com.google.ar.core.h) -> <init>
+    0:0:void b(android.os.Bundle) -> b
+    1:9:void c(android.os.Bundle) -> c
+com.google.vr.dynamite.client.DynamiteClient -> com.google.vr.dynamite.client.DynamiteClient:
+    1:1:void <clinit>() -> <clinit>
+    0:8:int checkVersion(android.content.Context,java.lang.String,java.lang.String,java.lang.String) -> checkVersion
+    0:2:java.lang.ClassLoader getRemoteClassLoader(android.content.Context,java.lang.String,java.lang.String) -> getRemoteClassLoader
+    0:3:android.content.Context getRemoteContext(android.content.Context,java.lang.String,java.lang.String) -> getRemoteContext
+    0:8:java.lang.ClassLoader getRemoteDexClassLoader(android.content.Context,java.lang.String) -> getRemoteDexClassLoader
+    0:2:com.google.vr.dynamite.client.e getRemoteLibraryLoaderFromInfo(com.google.vr.dynamite.client.f) -> getRemoteLibraryLoaderFromInfo
+    0:8:long loadNativeRemoteLibrary(android.content.Context,java.lang.String,java.lang.String) -> loadNativeRemoteLibrary
+com.google.vr.dynamite.client.ObjectWrapper -> com.google.vr.dynamite.client.ObjectWrapper:
+    1:1:void <init>(java.lang.Object) -> <init>
+    1:1:com.google.vr.dynamite.client.IObjectWrapper b(java.lang.Object) -> b
+    1:15:java.lang.Object unwrap(com.google.vr.dynamite.client.IObjectWrapper,java.lang.Class) -> unwrap
+com.google.vr.dynamite.client.a -> com.google.vr.dynamite.client.a:
+# {"id":"sourceFile","fileName":"ILoadedInstanceCreator.java"}
+    1:1:void <init>(android.os.IBinder) -> <init>
+    1:8:com.google.vr.dynamite.client.INativeLibraryLoader newNativeLibraryLoader(com.google.vr.dynamite.client.IObjectWrapper,com.google.vr.dynamite.client.IObjectWrapper) -> newNativeLibraryLoader
+com.google.vr.dynamite.client.b -> com.google.vr.dynamite.client.b:
+# {"id":"sourceFile","fileName":"INativeLibraryLoader.java"}
+    1:1:void <init>(android.os.IBinder) -> <init>
+    1:5:int checkVersion(java.lang.String) -> checkVersion
+    1:5:long initializeAndLoadNativeLibrary(java.lang.String) -> initializeAndLoadNativeLibrary
+com.google.vr.dynamite.client.c -> com.google.vr.dynamite.client.c:
+# {"id":"sourceFile","fileName":"IObjectWrapper.java"}
+    1:1:void <init>() -> <init>
+com.google.vr.dynamite.client.d -> com.google.vr.dynamite.client.d:
+# {"id":"sourceFile","fileName":"LoaderException.java"}
+    1:1:void <init>() -> <init>
+    1:1:java.lang.String getMessage() -> getMessage
+com.google.vr.dynamite.client.e -> com.google.vr.dynamite.client.e:
+# {"id":"sourceFile","fileName":"RemoteLibraryLoader.java"}
+    0:0:void <init>(com.google.vr.dynamite.client.f) -> <init>
+    0:4:com.google.vr.dynamite.client.ILoadedInstanceCreator a(android.content.Context) -> a
+    0:3:android.content.Context b(android.content.Context) -> b
+    1:7:android.os.IBinder c(java.lang.ClassLoader) -> c
+com.google.vr.dynamite.client.f -> com.google.vr.dynamite.client.f:
+# {"id":"sourceFile","fileName":"TargetLibraryInfo.java"}
+    0:0:void <init>(java.lang.String,java.lang.String) -> <init>
+    0:0:java.lang.String a() -> a
+    1:3:boolean equals(java.lang.Object) -> equals
+    1:2:int hashCode() -> hashCode
+    1:5:java.lang.String toString() -> toString
+com.unity3d.player.A -> com.unity3d.player.A:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.NetworkConnectivityNougat) -> <init>
+    0:0:void onAvailable(android.net.Network) -> onAvailable
+    0:0:void onCapabilitiesChanged(android.net.Network,android.net.NetworkCapabilities) -> onCapabilitiesChanged
+    0:0:void onLost(android.net.Network) -> onLost
+    0:0:void onUnavailable() -> onUnavailable
+com.unity3d.player.A0 -> com.unity3d.player.A0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.AudioVolumeHandler -> com.unity3d.player.AudioVolumeHandler:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.B -> com.unity3d.player.B:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(java.lang.Runnable) -> <init>
+com.unity3d.player.B0 -> com.unity3d.player.B0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.BuildConfig -> com.unity3d.player.BuildConfig:
+    7:7:void <clinit>() -> <clinit>
+    6:6:void <init>() -> <init>
+com.unity3d.player.C -> com.unity3d.player.C:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(java.lang.Runnable) -> <init>
+    0:0:void registerOnBackPressedCallback() -> registerOnBackPressedCallback
+    0:0:void unregisterOnBackPressedCallback() -> unregisterOnBackPressedCallback
+com.unity3d.player.C0 -> com.unity3d.player.C0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.Camera2Wrapper -> com.unity3d.player.Camera2Wrapper:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:void a(java.lang.Object) -> a
+    0:0:void a(java.nio.ByteBuffer,java.nio.ByteBuffer,java.nio.ByteBuffer,int,int,int) -> a
+    0:0:void closeCamera2() -> closeCamera2
+    0:0:int getCamera2Count() -> getCamera2Count
+    0:0:int getCamera2FocalLengthEquivalent(int) -> getCamera2FocalLengthEquivalent
+    0:0:int[] getCamera2Resolutions(int) -> getCamera2Resolutions
+    0:0:int getCamera2SensorOrientation(int) -> getCamera2SensorOrientation
+    0:0:android.graphics.Rect getFrameSizeCamera2() -> getFrameSizeCamera2
+    0:0:boolean initializeCamera2(int,int,int,int,int,android.view.Surface) -> initializeCamera2
+    0:0:boolean isCamera2AutoFocusPointSupported(int) -> isCamera2AutoFocusPointSupported
+    0:0:boolean isCamera2FrontFacing(int) -> isCamera2FrontFacing
+    0:0:void pauseCamera2() -> pauseCamera2
+    0:0:boolean setAutoFocusPoint(float,float) -> setAutoFocusPoint
+    0:0:void startCamera2() -> startCamera2
+    0:0:void stopCamera2() -> stopCamera2
+com.unity3d.player.D -> com.unity3d.player.D:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.window.OnBackInvokedDispatcher,int,java.lang.Runnable) -> <init>
+    0:0:com.unity3d.player.C a(java.lang.Object,int,java.lang.Runnable) -> a
+    0:0:void registerOnBackPressedCallback() -> registerOnBackPressedCallback
+    0:0:void unregisterOnBackPressedCallback() -> unregisterOnBackPressedCallback
+com.unity3d.player.D0 -> com.unity3d.player.D0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,android.content.Context,int) -> <init>
+    0:0:void onOrientationChanged(int) -> onOrientationChanged
+com.unity3d.player.E -> com.unity3d.player.E:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.E0 -> com.unity3d.player.E0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,float) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.F -> com.unity3d.player.F:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.F0 -> com.unity3d.player.F0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,float) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.G -> com.unity3d.player.G:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.G0 -> com.unity3d.player.G0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,int) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.GoogleARCoreApi -> com.unity3d.player.GoogleARCoreApi:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.H -> com.unity3d.player.H:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.PermissionFragment,java.lang.String[]) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.H0 -> com.unity3d.player.H0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.HFPStatus -> com.unity3d.player.HFPStatus:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:boolean -$$Nest$fgetc(com.unity3d.player.HFPStatus) -> -$$Nest$fgetc
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.media.AudioManager -$$Nest$fgetd(com.unity3d.player.HFPStatus) -> -$$Nest$fgetd
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputf(com.unity3d.player.HFPStatus,int) -> -$$Nest$fputf
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$ma(com.unity3d.player.HFPStatus) -> -$$Nest$ma
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:void b() -> b
+    0:0:void clearHFPStat() -> clearHFPStat
+    0:0:boolean getHFPStat() -> getHFPStat
+    0:0:void requestHFPStat() -> requestHFPStat
+    0:0:void setHFPRecordingStat(boolean) -> setHFPRecordingStat
+com.unity3d.player.HFPStatus$1 -> com.unity3d.player.HFPStatus$1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.HFPStatus) -> <init>
+    0:0:void onReceive(android.content.Context,android.content.Intent) -> onReceive
+com.unity3d.player.I -> com.unity3d.player.I:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.IPermissionRequestCallbacks,java.lang.String,int,boolean) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.I0 -> com.unity3d.player.I0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void run() -> run
+com.unity3d.player.IAssetPackManagerDownloadStatusCallback -> com.unity3d.player.IAssetPackManagerDownloadStatusCallback:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback -> com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.IAssetPackManagerStatusQueryCallback -> com.unity3d.player.IAssetPackManagerStatusQueryCallback:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.IPermissionRequestCallbacks -> com.unity3d.player.IPermissionRequestCallbacks:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.IUnityPlayerLifecycleEvents -> com.unity3d.player.IUnityPlayerLifecycleEvents:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.J -> com.unity3d.player.J:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a(android.view.SurfaceView) -> a
+    0:0:void onPixelCopyFinished(int) -> onPixelCopyFinished
+com.unity3d.player.J0 -> com.unity3d.player.J0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.K -> com.unity3d.player.K:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+com.unity3d.player.K0 -> com.unity3d.player.K0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.L -> com.unity3d.player.L:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,long,java.lang.Class[]) -> <init>
+    0:0:java.lang.Object a(java.lang.Object,java.lang.reflect.Method,java.lang.Object[],com.unity3d.player.N) -> a
+    0:0:void finalize() -> finalize
+    0:0:java.lang.Object invoke(java.lang.Object,java.lang.reflect.Method,java.lang.Object[]) -> invoke
+com.unity3d.player.L0 -> com.unity3d.player.L0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,int,android.view.Surface,java.util.concurrent.Semaphore) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.M -> com.unity3d.player.M:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:int -$$Nest$fgetd(com.unity3d.player.M) -> -$$Nest$fgetd
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(java.lang.Class,java.lang.String,java.lang.String) -> <init>
+    0:0:boolean equals(java.lang.Object) -> equals
+    0:0:int hashCode() -> hashCode
+com.unity3d.player.M0 -> com.unity3d.player.M0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.MultiWindowSupport -> com.unity3d.player.MultiWindowSupport:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:boolean isInMultiWindowMode(android.app.Activity) -> isInMultiWindowMode
+    0:0:boolean isMultiWindowModeChangedToTrue(android.app.Activity) -> isMultiWindowModeChangedToTrue
+    0:0:void saveMultiWindowMode(android.app.Activity) -> saveMultiWindowMode
+com.unity3d.player.N -> com.unity3d.player.N:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:long -$$Nest$fgeta(com.unity3d.player.N) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$fgetb(com.unity3d.player.N) -> -$$Nest$fgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputa(com.unity3d.player.N,long) -> -$$Nest$fputa
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(long,boolean) -> <init>
+com.unity3d.player.N0 -> com.unity3d.player.N0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.NativeLoader -> com.unity3d.player.NativeLoader:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.NetworkConnectivity -> com.unity3d.player.NetworkConnectivity:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:int b() -> b
+com.unity3d.player.NetworkConnectivityNougat -> com.unity3d.player.NetworkConnectivityNougat:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void -$$Nest$fputb(com.unity3d.player.NetworkConnectivityNougat,int) -> -$$Nest$fputb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:int b() -> b
+com.unity3d.player.O -> com.unity3d.player.O:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(long,long) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.O0 -> com.unity3d.player.O0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,java.util.concurrent.Semaphore) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.OrientationLockListener -> com.unity3d.player.OrientationLockListener:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:void b() -> b
+com.unity3d.player.P -> com.unity3d.player.P:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,android.widget.EditText) -> <init>
+    0:0:void createUI() -> createUI
+    0:0:void setOnClickListener(android.view.View$OnClickListener) -> setOnClickListener
+com.unity3d.player.P0 -> com.unity3d.player.P0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,java.util.concurrent.Semaphore) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.PermissionFragment -> com.unity3d.player.PermissionFragment:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void -$$Nest$mreportAllDenied(com.unity3d.player.PermissionFragment,java.lang.String[]) -> -$$Nest$mreportAllDenied
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>() -> <init>
+    0:0:void <init>(android.app.Activity,com.unity3d.player.IPermissionRequestCallbacks) -> <init>
+    0:0:void onCreate(android.os.Bundle) -> onCreate
+    0:0:void onRequestPermissionsResult(int,java.lang.String[],int[]) -> onRequestPermissionsResult
+    0:0:void reportAllDenied(java.lang.String[]) -> reportAllDenied
+com.unity3d.player.PlatformSupport -> com.unity3d.player.PlatformSupport:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <clinit>() -> <clinit>
+com.unity3d.player.PlayAssetDeliveryUnityWrapper -> com.unity3d.player.PlayAssetDeliveryUnityWrapper:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:com.unity3d.player.n a(android.content.Context) -> a
+    0:0:void a() -> a
+    0:0:void cancelAssetPackDownload(java.lang.String) -> cancelAssetPackDownload
+    0:0:void cancelAssetPackDownloads(java.lang.String[]) -> cancelAssetPackDownloads
+    0:0:void downloadAssetPack(java.lang.String,com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> downloadAssetPack
+    0:0:void downloadAssetPacks(java.lang.String[],com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> downloadAssetPacks
+    0:0:java.lang.String getAssetPackPath(java.lang.String) -> getAssetPackPath
+    0:0:void getAssetPackState(java.lang.String,com.unity3d.player.IAssetPackManagerStatusQueryCallback) -> getAssetPackState
+    0:0:void getAssetPackStates(java.lang.String[],com.unity3d.player.IAssetPackManagerStatusQueryCallback) -> getAssetPackStates
+    0:0:com.unity3d.player.PlayAssetDeliveryUnityWrapper getInstance() -> getInstance
+    0:0:com.unity3d.player.PlayAssetDeliveryUnityWrapper init(android.content.Context) -> init
+    0:0:boolean playCoreApiMissing() -> playCoreApiMissing
+    0:0:java.lang.Object registerDownloadStatusListener(com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> registerDownloadStatusListener
+    0:0:void removeAssetPack(java.lang.String) -> removeAssetPack
+    0:0:void requestToUseMobileData(android.app.Activity,com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback) -> requestToUseMobileData
+    0:0:void unregisterDownloadStatusListener(java.lang.Object) -> unregisterDownloadStatusListener
+com.unity3d.player.Q -> com.unity3d.player.Q:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.S) -> <init>
+    0:0:boolean onEditorAction(android.widget.TextView,int,android.view.KeyEvent) -> onEditorAction
+com.unity3d.player.Q0 -> com.unity3d.player.Q0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void onAccuracyChanged(android.hardware.Sensor,int) -> onAccuracyChanged
+    0:0:void onSensorChanged(android.hardware.SensorEvent) -> onSensorChanged
+com.unity3d.player.R0 -> com.unity3d.player.R0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void <init>(com.unity3d.player.UnityPlayer,com.unity3d.player.R0-IA) -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void onCallStateChanged(int,java.lang.String) -> onCallStateChanged
+com.unity3d.player.R0-IA -> com.unity3d.player.R0-IA:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+com.unity3d.player.ReflectionHelper -> com.unity3d.player.ReflectionHelper:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:long -$$Nest$sfgetb() -> -$$Nest$sfgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$smnativeProxyFinalize(long) -> -$$Nest$smnativeProxyFinalize
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.lang.Object -$$Nest$smnativeProxyInvoke(long,java.lang.String,java.lang.Object[]) -> -$$Nest$smnativeProxyInvoke
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$smnativeProxyJNIFreeGCHandle(long) -> -$$Nest$smnativeProxyJNIFreeGCHandle
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$smnativeProxyLogJNIInvokeException(long) -> -$$Nest$smnativeProxyLogJNIInvokeException
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:float a(java.lang.Class,java.lang.Class[],java.lang.Class[]) -> a
+    0:0:java.lang.Class a(java.lang.String,int[]) -> a
+    0:0:boolean a(com.unity3d.player.M) -> a
+    0:0:java.lang.Class[] a(java.lang.String) -> a
+    0:0:boolean beginProxyCall(long) -> beginProxyCall
+    0:0:java.lang.Object createInvocationError(long,boolean) -> createInvocationError
+    0:0:void endProxyCall() -> endProxyCall
+    0:0:void endUnityLaunch() -> endUnityLaunch
+    0:0:java.lang.reflect.Constructor getConstructorID(java.lang.Class,java.lang.String) -> getConstructorID
+    0:0:java.lang.reflect.Field getFieldID(java.lang.Class,java.lang.String,java.lang.String,boolean) -> getFieldID
+    0:0:java.lang.String getFieldSignature(java.lang.reflect.Field) -> getFieldSignature
+    0:0:java.lang.reflect.Method getMethodID(java.lang.Class,java.lang.String,java.lang.String,boolean) -> getMethodID
+    0:0:java.lang.Object newProxyInstance(com.unity3d.player.UnityPlayer,long,java.lang.Class) -> newProxyInstance
+    0:0:java.lang.Object newProxyInstance(com.unity3d.player.UnityPlayer,long,java.lang.Class[]) -> newProxyInstance
+com.unity3d.player.S -> com.unity3d.player.S:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:java.lang.String a() -> a
+    0:0:void a(java.lang.String,int,boolean,boolean,boolean,boolean,java.lang.String,int,boolean,boolean) -> a
+    0:0:void a(java.lang.String,boolean) -> a
+    0:0:void afterTextChanged(android.text.Editable) -> afterTextChanged
+    0:0:java.lang.String b() -> b
+    0:0:void beforeTextChanged(java.lang.CharSequence,int,int,int) -> beforeTextChanged
+    0:0:boolean d() -> d
+    0:0:void f() -> f
+    0:0:void invokeOnClose() -> invokeOnClose
+    0:0:void onTextChanged(java.lang.CharSequence,int,int,int) -> onTextChanged
+    0:0:void setupTextInput(java.lang.String,int,boolean,boolean,boolean,boolean,java.lang.String,int) -> setupTextInput
+com.unity3d.player.S0 -> com.unity3d.player.S0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:void <init>(int,java.lang.String) -> <init>
+com.unity3d.player.SoftInputProvider -> com.unity3d.player.SoftInputProvider:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:int a() -> a
+com.unity3d.player.T -> com.unity3d.player.T:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.U) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.T0 -> com.unity3d.player.T0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.U0) -> <init>
+    0:0:boolean handleMessage(android.os.Message) -> handleMessage
+com.unity3d.player.U -> com.unity3d.player.U:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:android.graphics.Rect a() -> a
+    0:0:void a(com.unity3d.player.S,boolean,boolean) -> a
+    0:0:void a(boolean) -> a
+    0:0:void b() -> b
+    0:0:com.unity3d.player.P createSoftInputView(android.widget.EditText) -> createSoftInputView
+    0:0:boolean dispatchTouchEvent(android.view.MotionEvent) -> dispatchTouchEvent
+    0:0:void onBackPressed() -> onBackPressed
+    0:0:void onClick(android.view.View) -> onClick
+    0:0:void onStop() -> onStop
+com.unity3d.player.U0 -> com.unity3d.player.U0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void -$$Nest$ma(com.unity3d.player.U0,com.unity3d.player.S0) -> -$$Nest$ma
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void <init>(com.unity3d.player.UnityPlayer,com.unity3d.player.U0-IA) -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void a(com.unity3d.player.S0) -> a
+    0:0:void run() -> run
+com.unity3d.player.U0-IA -> com.unity3d.player.U0-IA:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+com.unity3d.player.UnityCoreAssetPacksStatusCallbacks -> com.unity3d.player.UnityCoreAssetPacksStatusCallbacks:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void onStatusResult(long,java.lang.String[],int[],int[]) -> onStatusResult
+    0:0:void onStatusUpdate(java.lang.String,int,long,long,int,int) -> onStatusUpdate
+com.unity3d.player.UnityPermissions -> com.unity3d.player.UnityPermissions:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:boolean checkInfoForMetadata(android.content.pm.PackageItemInfo) -> checkInfoForMetadata
+    0:0:boolean hasUserAuthorizedPermission(android.content.Context,java.lang.String) -> hasUserAuthorizedPermission
+    0:0:void requestUserPermissions(android.app.Activity,java.lang.String[],com.unity3d.player.IPermissionRequestCallbacks) -> requestUserPermissions
+    0:0:boolean skipPermissionsDialog(android.app.Activity) -> skipPermissionsDialog
+com.unity3d.player.UnityPermissions$ModalWaitForPermissionResponse -> com.unity3d.player.UnityPermissions$ModalWaitForPermissionResponse:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>() -> <init>
+    0:0:void onPermissionDenied(java.lang.String) -> onPermissionDenied
+    0:0:void onPermissionDeniedAndDontAskAgain(java.lang.String) -> onPermissionDeniedAndDontAskAgain
+    0:0:void onPermissionGranted(java.lang.String) -> onPermissionGranted
+    0:0:void waitForResponse() -> waitForResponse
+com.unity3d.player.UnityPlayer -> com.unity3d.player.UnityPlayer:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:android.app.Activity -$$Nest$fgetmActivity(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmActivity
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.content.Context -$$Nest$fgetmContext(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmContext
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.i0 -$$Nest$fgetmGlView(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmGlView
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:int -$$Nest$fgetmInitialScreenOrientation(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmInitialScreenOrientation
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$fgetmMainDisplayOverride(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmMainDisplayOverride
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:int -$$Nest$fgetmNaturalOrientation(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetmNaturalOrientation
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.a.f -$$Nest$fgetm_SplashScreen(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetm_SplashScreen
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.IUnityPlayerLifecycleEvents -$$Nest$fgetm_UnityPlayerLifecycleEvents(com.unity3d.player.UnityPlayer) -> -$$Nest$fgetm_UnityPlayerLifecycleEvents
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputmQuitting(com.unity3d.player.UnityPlayer,boolean) -> -$$Nest$fputmQuitting
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputmVideoPlayerProxy(com.unity3d.player.UnityPlayer,com.unity3d.player.i1) -> -$$Nest$fputmVideoPlayerProxy
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputm_SplashScreen(com.unity3d.player.UnityPlayer,com.unity3d.player.a.f) -> -$$Nest$fputm_SplashScreen
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mDisableStaticSplashScreen(com.unity3d.player.UnityPlayer) -> -$$Nest$mDisableStaticSplashScreen
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mdismissSoftInput(com.unity3d.player.UnityPlayer) -> -$$Nest$mdismissSoftInput
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mfinish(com.unity3d.player.UnityPlayer) -> -$$Nest$mfinish
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mgetAutoReportFullyDrawnEnabled(com.unity3d.player.UnityPlayer) -> -$$Nest$mgetAutoReportFullyDrawnEnabled
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mgetHaveAndroidWindowSupport(com.unity3d.player.UnityPlayer) -> -$$Nest$mgetHaveAndroidWindowSupport
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mgetSplashEnabled(com.unity3d.player.UnityPlayer) -> -$$Nest$mgetSplashEnabled
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeFocusChanged(com.unity3d.player.UnityPlayer,boolean) -> -$$Nest$mnativeFocusChanged
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mnativeIsAutorotationOn(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeIsAutorotationOn
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeLowMemory(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeLowMemory
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeMuteMasterAudio(com.unity3d.player.UnityPlayer,boolean) -> -$$Nest$mnativeMuteMasterAudio
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeOrientationChanged(com.unity3d.player.UnityPlayer,int,int) -> -$$Nest$mnativeOrientationChanged
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mnativePause(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativePause
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeRecreateGfxState(com.unity3d.player.UnityPlayer,int,android.view.Surface) -> -$$Nest$mnativeRecreateGfxState
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$mnativeRender(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeRender
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeReportKeyboardConfigChanged(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeReportKeyboardConfigChanged
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeResume(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeResume
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSendSurfaceChangedEvent(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeSendSurfaceChangedEvent
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSetInputArea(com.unity3d.player.UnityPlayer,int,int,int,int) -> -$$Nest$mnativeSetInputArea
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSetInputSelection(com.unity3d.player.UnityPlayer,int,int) -> -$$Nest$mnativeSetInputSelection
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSetInputString(com.unity3d.player.UnityPlayer,java.lang.String) -> -$$Nest$mnativeSetInputString
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSetKeyboardIsVisible(com.unity3d.player.UnityPlayer,boolean) -> -$$Nest$mnativeSetKeyboardIsVisible
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSetLaunchURL(com.unity3d.player.UnityPlayer,java.lang.String) -> -$$Nest$mnativeSetLaunchURL
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSoftInputCanceled(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeSoftInputCanceled
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSoftInputClosed(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeSoftInputClosed
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mnativeSoftInputLostFocus(com.unity3d.player.UnityPlayer) -> -$$Nest$mnativeSoftInputLostFocus
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mqueueDestroy(com.unity3d.player.UnityPlayer) -> -$$Nest$mqueueDestroy
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mshutdown(com.unity3d.player.UnityPlayer) -> -$$Nest$mshutdown
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void <init>(android.content.Context,com.unity3d.player.IUnityPlayerLifecycleEvents) -> <init>
+    0:0:void DisableStaticSplashScreen() -> DisableStaticSplashScreen
+    0:0:void EarlyEnableFullScreenIfEnabled() -> EarlyEnableFullScreenIfEnabled
+    0:0:java.lang.String GetGlViewContentDescription(android.content.Context) -> GetGlViewContentDescription
+    0:0:boolean IsWindowTranslucent() -> IsWindowTranslucent
+    0:0:void UnitySendMessage(java.lang.String,java.lang.String,java.lang.String) -> UnitySendMessage
+    0:0:void addPhoneCallListener() -> addPhoneCallListener
+    0:0:boolean addViewToPlayer(android.view.View,boolean) -> addViewToPlayer
+    0:0:void checkResumePlayer() -> checkResumePlayer
+    0:0:void configurationChanged(android.content.res.Configuration) -> configurationChanged
+    0:0:void destroy() -> destroy
+    0:0:void disableLogger() -> disableLogger
+    0:0:void dismissSoftInput() -> dismissSoftInput
+    0:0:boolean displayChanged(int,android.view.Surface) -> displayChanged
+    0:0:void executeGLThreadJobs() -> executeGLThreadJobs
+    0:0:void finish() -> finish
+    0:0:boolean getARCoreEnabled() -> getARCoreEnabled
+    0:0:android.app.Activity getActivity() -> getActivity
+    0:0:android.content.pm.ActivityInfo getActivityInfo() -> getActivityInfo
+    0:0:android.content.pm.ApplicationInfo getApplicationInfo() -> getApplicationInfo
+    0:0:boolean getAutoReportFullyDrawnEnabled() -> getAutoReportFullyDrawnEnabled
+    0:0:java.lang.String getClipboardText() -> getClipboardText
+    0:0:boolean getHaveAndroidWindowSupport() -> getHaveAndroidWindowSupport
+    0:0:java.lang.String getKeyboardLayout() -> getKeyboardLayout
+    0:0:boolean getLaunchFullscreen() -> getLaunchFullscreen
+    0:0:java.lang.String getLaunchURL() -> getLaunchURL
+    0:0:int getNaturalOrientation(int) -> getNaturalOrientation
+    0:0:int getNetworkConnectivity() -> getNetworkConnectivity
+    0:0:java.lang.String getNetworkProxySettings(java.lang.String) -> getNetworkProxySettings
+    0:0:java.lang.String getProcessName() -> getProcessName
+    0:0:float getScreenBrightness() -> getScreenBrightness
+    0:0:android.os.Bundle getSettings() -> getSettings
+    0:0:long getSoftInputTimeout() -> getSoftInputTimeout
+    0:0:boolean getSplashEnabled() -> getSplashEnabled
+    0:0:int getSplashMode() -> getSplashMode
+    0:0:int getUaaLLaunchProcessType() -> getUaaLLaunchProcessType
+    0:0:java.lang.String getUnityNativeLibraryPath(android.content.Context) -> getUnityNativeLibraryPath
+    0:0:android.view.View getView() -> getView
+    0:0:void hidePreservedContent() -> hidePreservedContent
+    0:0:void hideSoftInput() -> hideSoftInput
+    0:0:void hideStatusBar() -> hideStatusBar
+    0:0:void init(int,boolean) -> init
+    0:0:boolean initializeGoogleAr() -> initializeGoogleAr
+    0:0:boolean injectEvent(android.view.InputEvent) -> injectEvent
+    0:0:boolean injectEvent(android.view.InputEvent,int) -> injectEvent
+    0:0:boolean isFinishing() -> isFinishing
+    0:0:boolean isUaaLUseCase() -> isUaaLUseCase
+    0:0:void kill() -> kill
+    0:0:boolean loadLibrary(java.lang.String) -> loadLibrary
+    0:0:java.lang.String loadNative(java.lang.String) -> loadNative
+    0:0:java.lang.String logLoadLibMainError(java.lang.String,java.lang.String) -> logLoadLibMainError
+    0:0:void lowMemory() -> lowMemory
+    0:0:void newIntent(android.content.Intent) -> newIntent
+    0:0:boolean onGenericMotionEvent(android.view.MotionEvent) -> onGenericMotionEvent
+    0:0:boolean onKeyDown(int,android.view.KeyEvent) -> onKeyDown
+    0:0:boolean onKeyLongPress(int,android.view.KeyEvent) -> onKeyLongPress
+    0:0:boolean onKeyMultiple(int,int,android.view.KeyEvent) -> onKeyMultiple
+    0:0:boolean onKeyUp(int,android.view.KeyEvent) -> onKeyUp
+    0:0:void onPause() -> onPause
+    0:0:void onResume() -> onResume
+    0:0:void onStart() -> onStart
+    0:0:void onStop() -> onStop
+    0:0:boolean onTouchEvent(android.view.MotionEvent) -> onTouchEvent
+    0:0:void onUnityPlayerQuitted() -> onUnityPlayerQuitted
+    0:0:void onUnityPlayerUnloaded() -> onUnityPlayerUnloaded
+    0:0:void pause() -> pause
+    0:0:void pauseJavaAndCallUnloadCallback() -> pauseJavaAndCallUnloadCallback
+    0:0:void pauseUnity() -> pauseUnity
+    0:0:void postOnUiThread(java.lang.Runnable) -> postOnUiThread
+    0:0:void preloadJavaPlugins() -> preloadJavaPlugins
+    0:0:void queueDestroy() -> queueDestroy
+    0:0:void queueGLThreadEvent(com.unity3d.player.V0) -> queueGLThreadEvent
+    0:0:void queueGLThreadEvent(java.lang.Runnable) -> queueGLThreadEvent
+    0:0:void quit() -> quit
+    0:0:void raiseFocusListener(boolean) -> raiseFocusListener
+    0:0:void removeViewFromPlayer(android.view.View) -> removeViewFromPlayer
+    0:0:void reportError(java.lang.String,java.lang.String) -> reportError
+    0:0:void reportSoftInputArea(android.graphics.Rect) -> reportSoftInputArea
+    0:0:void reportSoftInputIsVisible(boolean) -> reportSoftInputIsVisible
+    0:0:void reportSoftInputSelection(int,int) -> reportSoftInputSelection
+    0:0:void reportSoftInputStr(java.lang.String,int,boolean) -> reportSoftInputStr
+    0:0:void requestUserAuthorization(java.lang.String) -> requestUserAuthorization
+    0:0:void resume() -> resume
+    0:0:void runOnAnonymousThread(java.lang.Runnable) -> runOnAnonymousThread
+    0:0:void runOnUiThread(java.lang.Runnable) -> runOnUiThread
+    0:0:void sendSurfaceChangedEvent() -> sendSurfaceChangedEvent
+    0:0:void setBackButtonLeavesApp(boolean) -> setBackButtonLeavesApp
+    0:0:void setCharacterLimit(int) -> setCharacterLimit
+    0:0:void setClipboardText(java.lang.String) -> setClipboardText
+    0:0:void setHideInputField(boolean) -> setHideInputField
+    0:0:void setMainSurfaceViewAspectRatio(float) -> setMainSurfaceViewAspectRatio
+    0:0:void setOnHandleFocusListener(com.unity3d.player.E) -> setOnHandleFocusListener
+    0:0:void setScreenBrightness(float) -> setScreenBrightness
+    0:0:void setSelection(int,int) -> setSelection
+    0:0:void setSoftInputStr(java.lang.String) -> setSoftInputStr
+    0:0:void setupUnityToBePaused() -> setupUnityToBePaused
+    0:0:void setupUnityToBeResumed() -> setupUnityToBeResumed
+    0:0:void showSoftInput(java.lang.String,int,boolean,boolean,boolean,boolean,java.lang.String,int,boolean,boolean) -> showSoftInput
+    0:0:boolean showVideoPlayer(java.lang.String,int,int,int,boolean,int,int) -> showVideoPlayer
+    0:0:void shutdown() -> shutdown
+    0:0:boolean skipPermissionsDialog() -> skipPermissionsDialog
+    0:0:void startActivityIndicator(int) -> startActivityIndicator
+    0:0:boolean startOrientationListener(int) -> startOrientationListener
+    0:0:void stopActivityIndicator() -> stopActivityIndicator
+    0:0:boolean stopOrientationListener() -> stopOrientationListener
+    0:0:void swapViews(android.view.View,android.view.View) -> swapViews
+    0:0:void toggleGyroscopeSensor(boolean) -> toggleGyroscopeSensor
+    0:0:void unload() -> unload
+    0:0:void unloadNative() -> unloadNative
+    0:0:boolean updateDisplayInternal(int,android.view.Surface) -> updateDisplayInternal
+    0:0:void updateGLDisplay(int,android.view.Surface) -> updateGLDisplay
+    0:0:void windowFocusChanged(boolean) -> windowFocusChanged
+com.unity3d.player.UnityPlayer$SynchronizationTimeout -> com.unity3d.player.UnityPlayer$SynchronizationTimeout:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:void <init>(java.lang.String,int,int) -> <init>
+    0:0:int getTimeout() -> getTimeout
+    0:0:void setTimeout(int) -> setTimeout
+    0:0:void setTimeoutForAll(int) -> setTimeoutForAll
+    0:0:com.unity3d.player.UnityPlayer$SynchronizationTimeout valueOf(java.lang.String) -> valueOf
+    0:0:com.unity3d.player.UnityPlayer$SynchronizationTimeout[] values() -> values
+com.unity3d.player.UnityPlayerActivity -> com.unity3d.player.UnityPlayerActivity:
+    15:15:void <init>() -> <init>
+    136:138:boolean dispatchKeyEvent(android.view.KeyEvent) -> dispatchKeyEvent
+    121:123:void onConfigurationChanged(android.content.res.Configuration) -> onConfigurationChanged
+    34:43:void onCreate(android.os.Bundle) -> onCreate
+    67:69:void onDestroy() -> onDestroy
+    145:145:boolean onGenericMotionEvent(android.view.MotionEvent) -> onGenericMotionEvent
+    143:143:boolean onKeyDown(int,android.view.KeyEvent) -> onKeyDown
+    142:142:boolean onKeyUp(int,android.view.KeyEvent) -> onKeyUp
+    104:106:void onLowMemory() -> onLowMemory
+    60:62:void onNewIntent(android.content.Intent) -> onNewIntent
+    90:92:void onPause() -> onPause
+    97:99:void onResume() -> onResume
+    83:85:void onStart() -> onStart
+    77:79:void onStop() -> onStop
+    144:144:boolean onTouchEvent(android.view.MotionEvent) -> onTouchEvent
+    111:116:void onTrimMemory(int) -> onTrimMemory
+    52:52:void onUnityPlayerQuitted() -> onUnityPlayerQuitted
+    47:48:void onUnityPlayerUnloaded() -> onUnityPlayerUnloaded
+    128:130:void onWindowFocusChanged(boolean) -> onWindowFocusChanged
+    28:28:java.lang.String updateUnityCommandLineArguments(java.lang.String) -> updateUnityCommandLineArguments
+com.unity3d.player.V -> com.unity3d.player.V:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.X) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.V0 -> com.unity3d.player.V0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void <init>(com.unity3d.player.UnityPlayer,com.unity3d.player.V0-IA) -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void run() -> run
+com.unity3d.player.V0-IA -> com.unity3d.player.V0-IA:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+com.unity3d.player.W -> com.unity3d.player.W:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.S) -> <init>
+    0:0:void onEditorAction(int) -> onEditorAction
+    0:0:boolean onKeyPreIme(int,android.view.KeyEvent) -> onKeyPreIme
+    0:0:void onSelectionChanged(int,int) -> onSelectionChanged
+com.unity3d.player.W0 -> com.unity3d.player.W0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>() -> <init>
+    0:0:boolean a() -> a
+    0:0:boolean a(boolean) -> a
+    0:0:void b(boolean) -> b
+    0:0:boolean b() -> b
+    0:0:void c(boolean) -> c
+    0:0:boolean c() -> c
+    0:0:void d(boolean) -> d
+    0:0:boolean d() -> d
+    0:0:void e() -> e
+    0:0:void e(boolean) -> e
+    0:0:void f() -> f
+    0:0:java.lang.String toString() -> toString
+com.unity3d.player.X -> com.unity3d.player.X:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void a(boolean) -> a
+    0:0:void c() -> c
+    0:0:android.widget.EditText createEditText(com.unity3d.player.S) -> createEditText
+    0:0:boolean d() -> d
+    0:0:void e() -> e
+com.unity3d.player.X0 -> com.unity3d.player.X0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.a1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.Y -> com.unity3d.player.Y:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.c0) -> <init>
+    0:0:void onDismiss(android.content.DialogInterface) -> onDismiss
+com.unity3d.player.Y0 -> com.unity3d.player.Y0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.Z -> com.unity3d.player.Z:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.c0) -> <init>
+    0:0:void onGlobalLayout() -> onGlobalLayout
+com.unity3d.player.Z0 -> com.unity3d.player.Z0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void -$$Nest$fputb(com.unity3d.player.Z0,boolean) -> -$$Nest$fputb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(com.unity3d.player.a1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.a -> com.unity3d.player.a:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:boolean onTouch(android.view.View,android.view.MotionEvent) -> onTouch
+com.unity3d.player.a.a -> com.unity3d.player.a.a:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:int a(int) -> a
+    0:0:int[] b(int) -> b
+com.unity3d.player.a.b -> com.unity3d.player.a.b:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.a.c -> com.unity3d.player.a.c:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.a.d -> com.unity3d.player.a.d:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:int a(int) -> a
+com.unity3d.player.a.e -> com.unity3d.player.a.e:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:int[] a() -> a
+com.unity3d.player.a.f -> com.unity3d.player.a.f:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,int) -> <init>
+    0:0:void onDetachedFromWindow() -> onDetachedFromWindow
+    0:0:void onLayout(boolean,int,int,int,int) -> onLayout
+com.unity3d.player.a0 -> com.unity3d.player.a0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.c0) -> <init>
+    0:0:void onCancel(android.content.DialogInterface) -> onCancel
+com.unity3d.player.a1 -> com.unity3d.player.a1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void -$$Nest$ma(com.unity3d.player.a1,int) -> -$$Nest$ma
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer,java.lang.String,int,int,int,boolean,long,long,com.unity3d.player.Y0) -> <init>
+    0:0:void a(int) -> a
+    0:0:boolean a() -> a
+    0:0:boolean canPause() -> canPause
+    0:0:boolean canSeekBackward() -> canSeekBackward
+    0:0:boolean canSeekForward() -> canSeekForward
+    0:0:void cancelOnPrepare() -> cancelOnPrepare
+    0:0:void destroyPlayer() -> destroyPlayer
+    0:0:void doCleanUp() -> doCleanUp
+    0:0:boolean exitOnKeypress(int,android.view.KeyEvent) -> exitOnKeypress
+    0:0:int getAudioSessionId() -> getAudioSessionId
+    0:0:int getBufferPercentage() -> getBufferPercentage
+    0:0:int getCurrentPosition() -> getCurrentPosition
+    0:0:int getDuration() -> getDuration
+    0:0:boolean isPlaying() -> isPlaying
+    0:0:void onBufferingUpdate(android.media.MediaPlayer,int) -> onBufferingUpdate
+    0:0:void onCompletion(android.media.MediaPlayer) -> onCompletion
+    0:0:boolean onKeyDown(int,android.view.KeyEvent) -> onKeyDown
+    0:0:boolean onKeyUp(int,android.view.KeyEvent) -> onKeyUp
+    0:0:void onPrepared(android.media.MediaPlayer) -> onPrepared
+    0:0:boolean onTouchEvent(android.view.MotionEvent) -> onTouchEvent
+    0:0:void onVideoSizeChanged(android.media.MediaPlayer,int,int) -> onVideoSizeChanged
+    0:0:void pause() -> pause
+    0:0:void seekTo(int) -> seekTo
+    0:0:void start() -> start
+    0:0:void surfaceChanged(android.view.SurfaceHolder,int,int,int) -> surfaceChanged
+    0:0:void surfaceCreated(android.view.SurfaceHolder) -> surfaceCreated
+    0:0:void surfaceDestroyed(android.view.SurfaceHolder) -> surfaceDestroyed
+    0:0:void updateVideoLayout() -> updateVideoLayout
+com.unity3d.player.b -> com.unity3d.player.b:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:boolean onKey(android.view.View,int,android.view.KeyEvent) -> onKey
+com.unity3d.player.b0 -> com.unity3d.player.b0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.c0,android.content.Context,com.unity3d.player.S) -> <init>
+    0:0:boolean onKeyPreIme(int,android.view.KeyEvent) -> onKeyPreIme
+    0:0:void onWindowFocusChanged(boolean) -> onWindowFocusChanged
+com.unity3d.player.b1 -> com.unity3d.player.b1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.c1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.c -> com.unity3d.player.c:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:void a() -> a
+    0:0:void a(android.app.Activity,com.unity3d.player.UnityPlayer,int) -> a
+com.unity3d.player.c0 -> com.unity3d.player.c0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void a(java.lang.String,int,boolean,boolean,boolean,boolean,java.lang.String,int,boolean,boolean) -> a
+    0:0:void a(boolean) -> a
+    0:0:void c() -> c
+    0:0:android.widget.EditText createEditText(com.unity3d.player.S) -> createEditText
+    0:0:void e() -> e
+    0:0:void reportSoftInputArea() -> reportSoftInputArea
+com.unity3d.player.c1 -> com.unity3d.player.c1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.d1) -> <init>
+    0:0:void a(int) -> a
+com.unity3d.player.d -> com.unity3d.player.d:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.a.c) -> <init>
+    0:0:void onBackInvoked() -> onBackInvoked
+com.unity3d.player.d0 -> com.unity3d.player.d0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.d1 -> com.unity3d.player.d1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.i1,java.lang.String,int,int,int,boolean,long,long) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.e -> com.unity3d.player.e:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:android.window.OnBackInvokedDispatcher a(java.lang.Object) -> a
+    0:0:void a(android.window.OnBackInvokedDispatcher,int,android.window.OnBackInvokedCallback) -> a
+    0:0:void a(android.window.OnBackInvokedDispatcher,android.window.OnBackInvokedCallback) -> a
+com.unity3d.player.e0 -> com.unity3d.player.e0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.os.Handler,com.unity3d.player.d0) -> <init>
+    0:0:boolean deliverSelfNotifications() -> deliverSelfNotifications
+    0:0:void onChange(boolean) -> onChange
+com.unity3d.player.e1 -> com.unity3d.player.e1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.i1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.f -> com.unity3d.player.f:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void a(float) -> a
+    0:0:boolean a() -> a
+    0:0:boolean onGenericMotionEvent(android.view.MotionEvent) -> onGenericMotionEvent
+    0:0:void onMeasure(int,int) -> onMeasure
+    0:0:boolean onTouchEvent(android.view.MotionEvent) -> onTouchEvent
+com.unity3d.player.f0 -> com.unity3d.player.f0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:void a(com.unity3d.player.d0) -> a
+com.unity3d.player.f1 -> com.unity3d.player.f1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.i1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.g -> com.unity3d.player.g:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(java.util.Set,java.lang.String,int,long,long,int,int) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.g0 -> com.unity3d.player.g0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void a() -> a
+    0:0:void a(java.lang.String) -> a
+    0:0:void uncaughtException(java.lang.Thread,java.lang.Throwable) -> uncaughtException
+com.unity3d.player.g1 -> com.unity3d.player.g1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.i1) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.h -> com.unity3d.player.h:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.n,com.unity3d.player.IAssetPackManagerDownloadStatusCallback,android.os.Looper) -> <init>
+    0:0:void a(com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> a
+    0:0:void onStateUpdate(java.lang.Object) -> onStateUpdate
+com.unity3d.player.h0 -> com.unity3d.player.h0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.i0) -> <init>
+    0:0:void surfaceChanged(android.view.SurfaceHolder,int,int,int) -> surfaceChanged
+    0:0:void surfaceCreated(android.view.SurfaceHolder) -> surfaceCreated
+    0:0:void surfaceDestroyed(android.view.SurfaceHolder) -> surfaceDestroyed
+com.unity3d.player.h1 -> com.unity3d.player.h1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.i -> com.unity3d.player.i:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback,boolean) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.i0 -> com.unity3d.player.i0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:com.unity3d.player.f -$$Nest$fgeta(com.unity3d.player.i0) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.UnityPlayer -$$Nest$fgetb(com.unity3d.player.i0) -> -$$Nest$fgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.K -$$Nest$fgetc(com.unity3d.player.i0) -> -$$Nest$fgetc
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(android.content.Context,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:java.lang.String a(android.content.Context) -> a
+    0:0:void a(float) -> a
+    0:0:boolean a() -> a
+    0:0:void b() -> b
+    0:0:boolean c() -> c
+com.unity3d.player.i1 -> com.unity3d.player.i1:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:com.unity3d.player.UnityPlayer -$$Nest$fgeta(com.unity3d.player.i1) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.content.Context -$$Nest$fgetb(com.unity3d.player.i1) -> -$$Nest$fgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.h1 -$$Nest$fgetc(com.unity3d.player.i1) -> -$$Nest$fgetc
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.util.concurrent.Semaphore -$$Nest$fgetd(com.unity3d.player.i1) -> -$$Nest$fgetd
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.util.concurrent.locks.ReentrantLock -$$Nest$fgete(com.unity3d.player.i1) -> -$$Nest$fgete
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.a1 -$$Nest$fgetf(com.unity3d.player.i1) -> -$$Nest$fgetf
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:boolean -$$Nest$fgeti(com.unity3d.player.i1) -> -$$Nest$fgeti
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputf(com.unity3d.player.i1,com.unity3d.player.a1) -> -$$Nest$fputf
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputg(com.unity3d.player.i1,int) -> -$$Nest$fputg
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputi(com.unity3d.player.i1,boolean) -> -$$Nest$fputi
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void a() -> a
+    0:0:boolean a(android.content.Context,java.lang.String,int,int,int,boolean,long,long,com.unity3d.player.h1) -> a
+    0:0:void b() -> b
+    0:0:void c() -> c
+    0:0:void runOnUiThread(java.lang.Runnable) -> runOnUiThread
+com.unity3d.player.j -> com.unity3d.player.j:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback) -> <init>
+    0:0:void onSuccess(java.lang.Object) -> onSuccess
+com.unity3d.player.j0 -> com.unity3d.player.j0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.k -> com.unity3d.player.k:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(java.lang.String,com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> <init>
+    0:0:void onComplete(com.google.android.gms.tasks.Task) -> onComplete
+com.unity3d.player.k0 -> com.unity3d.player.k0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.l -> com.unity3d.player.l:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.IAssetPackManagerStatusQueryCallback,long,java.lang.String[],int[],int[]) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.l0 -> com.unity3d.player.l0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.m0) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.m -> com.unity3d.player.m:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(java.lang.String[],com.unity3d.player.IAssetPackManagerStatusQueryCallback) -> <init>
+    0:0:void onComplete(com.google.android.gms.tasks.Task) -> onComplete
+com.unity3d.player.m0 -> com.unity3d.player.m0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,com.unity3d.player.UnityPlayer,java.lang.String,int,boolean,boolean,boolean,boolean,java.lang.String,int,boolean,boolean,java.util.concurrent.Semaphore) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.n -> com.unity3d.player.n:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:com.google.android.play.core.assetpacks.AssetPackManager -$$Nest$fgeta(com.unity3d.player.n) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.util.HashSet -$$Nest$fgetb(com.unity3d.player.n) -> -$$Nest$fgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.lang.Object -$$Nest$fgetc(com.unity3d.player.n) -> -$$Nest$fgetc
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputc(com.unity3d.player.n,java.lang.Object) -> -$$Nest$fputc
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:com.unity3d.player.n -$$Nest$sfgetd() -> -$$Nest$sfgetd
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:com.unity3d.player.n a(android.content.Context) -> a
+    0:0:java.lang.Object a(com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> a
+    0:0:java.lang.String a(java.lang.String) -> a
+    0:0:void a(android.app.Activity,com.unity3d.player.IAssetPackManagerMobileDataConfirmationCallback) -> a
+    0:0:void a(java.lang.Object) -> a
+    0:0:void a(java.lang.String[]) -> a
+    0:0:void a(java.lang.String[],com.unity3d.player.IAssetPackManagerDownloadStatusCallback) -> a
+    0:0:void a(java.lang.String[],com.unity3d.player.IAssetPackManagerStatusQueryCallback) -> a
+    0:0:void b(java.lang.String) -> b
+com.unity3d.player.n0 -> com.unity3d.player.n0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.o -> com.unity3d.player.o:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.os.Handler,android.media.AudioManager,com.unity3d.player.p) -> <init>
+    0:0:boolean deliverSelfNotifications() -> deliverSelfNotifications
+    0:0:void onChange(boolean,android.net.Uri) -> onChange
+com.unity3d.player.o0 -> com.unity3d.player.o0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.q0) -> <init>
+com.unity3d.player.p -> com.unity3d.player.p:
+# {"id":"sourceFile","fileName":"SourceFile"}
+com.unity3d.player.p0 -> com.unity3d.player.p0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.q0) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.q -> com.unity3d.player.q:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(android.content.Context) -> <init>
+    0:0:void a() -> a
+    0:0:void a(com.unity3d.player.p) -> a
+com.unity3d.player.q0 -> com.unity3d.player.q0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,java.util.concurrent.Semaphore,com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.r -> com.unity3d.player.r:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.w) -> <init>
+    0:0:void onCaptureCompleted(android.hardware.camera2.CameraCaptureSession,android.hardware.camera2.CaptureRequest,android.hardware.camera2.TotalCaptureResult) -> onCaptureCompleted
+    0:0:void onCaptureFailed(android.hardware.camera2.CameraCaptureSession,android.hardware.camera2.CaptureRequest,android.hardware.camera2.CaptureFailure) -> onCaptureFailed
+    0:0:void onCaptureSequenceAborted(android.hardware.camera2.CameraCaptureSession,int) -> onCaptureSequenceAborted
+    0:0:void onCaptureSequenceCompleted(android.hardware.camera2.CameraCaptureSession,int,long) -> onCaptureSequenceCompleted
+com.unity3d.player.r0 -> com.unity3d.player.r0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,java.lang.String) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.s -> com.unity3d.player.s:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.w) -> <init>
+    0:0:void onConfigureFailed(android.hardware.camera2.CameraCaptureSession) -> onConfigureFailed
+    0:0:void onConfigured(android.hardware.camera2.CameraCaptureSession) -> onConfigured
+com.unity3d.player.s0 -> com.unity3d.player.s0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,int) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.t -> com.unity3d.player.t:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.w) -> <init>
+    0:0:void onClosed(android.hardware.camera2.CameraDevice) -> onClosed
+    0:0:void onDisconnected(android.hardware.camera2.CameraDevice) -> onDisconnected
+    0:0:void onError(android.hardware.camera2.CameraDevice,int) -> onError
+    0:0:void onOpened(android.hardware.camera2.CameraDevice) -> onOpened
+com.unity3d.player.t0 -> com.unity3d.player.t0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,boolean) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.u -> com.unity3d.player.u:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.w) -> <init>
+    0:0:void onImageAvailable(android.media.ImageReader) -> onImageAvailable
+com.unity3d.player.u0 -> com.unity3d.player.u0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,int,int) -> <init>
+    0:0:void run() -> run
+com.unity3d.player.v -> com.unity3d.player.v:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.w) -> <init>
+    0:0:void onFrameAvailable(android.graphics.SurfaceTexture) -> onFrameAvailable
+com.unity3d.player.v0 -> com.unity3d.player.v0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,boolean,java.lang.String,int) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.w -> com.unity3d.player.w:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:com.unity3d.player.a.b -$$Nest$fgeta(com.unity3d.player.w) -> -$$Nest$fgeta
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.hardware.camera2.CameraDevice -$$Nest$fgetb(com.unity3d.player.w) -> -$$Nest$fgetb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.util.Range -$$Nest$fgetn(com.unity3d.player.w) -> -$$Nest$fgetn
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.media.Image -$$Nest$fgetp(com.unity3d.player.w) -> -$$Nest$fgetp
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.hardware.camera2.CaptureRequest$Builder -$$Nest$fgetq(com.unity3d.player.w) -> -$$Nest$fgetq
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.lang.Object -$$Nest$fgets(com.unity3d.player.w) -> -$$Nest$fgets
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:android.view.Surface -$$Nest$fgetv(com.unity3d.player.w) -> -$$Nest$fgetv
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputb(com.unity3d.player.w,android.hardware.camera2.CameraDevice) -> -$$Nest$fputb
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputp(com.unity3d.player.w,android.media.Image) -> -$$Nest$fputp
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputq(com.unity3d.player.w,android.hardware.camera2.CaptureRequest$Builder) -> -$$Nest$fputq
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$fputr(com.unity3d.player.w,android.hardware.camera2.CameraCaptureSession) -> -$$Nest$fputr
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$ma(com.unity3d.player.w,android.hardware.camera2.CameraDevice) -> -$$Nest$ma
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$ma(com.unity3d.player.w,java.lang.Object) -> -$$Nest$ma
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void -$$Nest$mg(com.unity3d.player.w) -> -$$Nest$mg
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:java.util.concurrent.Semaphore -$$Nest$sfgetD() -> -$$Nest$sfgetD
+      # {"id":"com.android.tools.r8.synthesized"}
+    0:0:void <clinit>() -> <clinit>
+    0:0:void <init>(com.unity3d.player.a.b) -> <init>
+    0:0:int a(android.content.Context) -> a
+    0:0:int a(android.content.Context,int) -> a
+    0:0:void a() -> a
+    0:0:void a(android.hardware.camera2.CameraDevice) -> a
+    0:0:void a(java.lang.Object) -> a
+    0:0:boolean a(float,float) -> a
+    0:0:boolean a(android.content.Context,int,int,int,int,int,android.view.Surface) -> a
+    0:0:void b() -> b
+    0:0:int[] b(android.content.Context,int) -> b
+    0:0:java.lang.String[] b(android.content.Context) -> b
+    0:0:int c(android.content.Context,int) -> c
+    0:0:android.graphics.Rect c() -> c
+    0:0:android.hardware.camera2.CameraManager c(android.content.Context) -> c
+    0:0:void d() -> d
+    0:0:boolean d(android.content.Context,int) -> d
+    0:0:void e() -> e
+    0:0:boolean e(android.content.Context,int) -> e
+    0:0:void f() -> f
+    0:0:void g() -> g
+    0:0:void h() -> h
+    0:0:void i() -> i
+com.unity3d.player.w0 -> com.unity3d.player.w0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer) -> <init>
+    0:0:void onClick(android.content.DialogInterface,int) -> onClick
+com.unity3d.player.x -> com.unity3d.player.x:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void a(android.app.Activity) -> a
+com.unity3d.player.x0 -> com.unity3d.player.x0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,int,int) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.y -> com.unity3d.player.y:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:java.lang.String a(android.view.inputmethod.InputMethodSubtype) -> a
+com.unity3d.player.y0 -> com.unity3d.player.y0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,android.graphics.Rect) -> <init>
+    0:0:void a() -> a
+com.unity3d.player.z -> com.unity3d.player.z:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void Log(int,java.lang.String) -> Log
+com.unity3d.player.z0 -> com.unity3d.player.z0:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(com.unity3d.player.UnityPlayer,boolean) -> <init>
+    0:0:void a() -> a
+com.unity3d.plugin.PermissionFragment -> com.unity3d.plugin.PermissionFragment:
+    17:19:void <init>() -> <init>
+    22:24:void <init>(com.unity3d.plugin.UnityAndroidPermissions$IPermissionRequestResult) -> <init>
+    28:38:void onCreate(android.os.Bundle) -> onCreate
+    42:56:void onRequestPermissionsResult(int,java.lang.String[],int[]) -> onRequestPermissionsResult
+com.unity3d.plugin.UnityAndroidPermissions -> com.unity3d.plugin.UnityAndroidPermissions:
+    10:10:void <init>() -> <init>
+    20:24:boolean IsPermissionGranted(android.app.Activity,java.lang.String) -> IsPermissionGranted
+    29:41:void RequestPermissionAsync(android.app.Activity,java.lang.String[],com.unity3d.plugin.UnityAndroidPermissions$IPermissionRequestResult) -> RequestPermissionAsync
+org.fmod.FMODAudioDevice -> org.fmod.FMODAudioDevice:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>() -> <init>
+    0:0:void close() -> close
+    0:0:boolean isRunning() -> isRunning
+    0:0:void releaseAudioTrack() -> releaseAudioTrack
+    0:0:void run() -> run
+    0:0:void start() -> start
+    0:0:int startAudioRecord(int,int,int) -> startAudioRecord
+    0:0:void stop() -> stop
+    0:0:void stopAudioRecord() -> stopAudioRecord
+org.fmod.a -> org.fmod.a:
+# {"id":"sourceFile","fileName":"SourceFile"}
+    0:0:void <init>(org.fmod.FMODAudioDevice,int,int) -> <init>
+    0:0:int a() -> a
+    0:0:void b() -> b
+    0:0:void c() -> c
+    0:0:void d() -> d
+    0:0:void run() -> run
